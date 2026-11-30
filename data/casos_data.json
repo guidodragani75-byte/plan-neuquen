@@ -2471,7 +2471,7 @@
     "cod_ant": "565",
     "domicilio": "EL SALVADOR Y SIMON BOLIVAR 0 CENTENARIO Neuquen",
     "rgrl": "SI",
-    "f_rgrl_carga": "06/07/2026",
+    "f_rgrl_carga": "30/11/2026",
     "f_rgrl_lim": "",
     "rgrl_vencido": false,
     "rar": "SI",
@@ -2479,7 +2479,7 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "04/08/2026",
-    "f_vis": "16/09/2026",
+    "f_vis": "30/11/2026",
     "preventor": "EMANUEL VALDERRAMA",
     "ref_nombre": "Alberto Gonzalez",
     "ref_mail": "sagonzalez@neuquen.gov.ar",
@@ -2488,7 +2488,7 @@
     "id_empresa": "170",
     "comentarios": "05/07/2026",
     "estado_visita": "efectuada",
-    "estado_visita_label": "Efectuada: 16/09/2026",
+    "estado_visita_label": "Efectuada: 30/11/2026",
     "kpi_tags": [
       "visitados",
       "rgrl_si",
@@ -6178,7 +6178,7 @@
     "id_empresa": "273",
     "comentarios": "13/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 12/08/2026 (109d)",
+    "estado_visita_label": "Vencida: 12/08/2026 (110d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_si",
@@ -9707,7 +9707,7 @@
     "id_empresa": "373",
     "comentarios": "13/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 12/08/2026 (109d)",
+    "estado_visita_label": "Vencida: 12/08/2026 (110d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_si",
@@ -10211,7 +10211,7 @@
     "id_empresa": "387",
     "comentarios": "13/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 12/08/2026 (109d)",
+    "estado_visita_label": "Vencida: 12/08/2026 (110d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_si",
@@ -14138,7 +14138,7 @@
     "id_empresa": "501",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (92d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (93d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -14462,7 +14462,7 @@
     "id_empresa": "510",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (92d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (93d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -16376,7 +16376,7 @@
     "id_empresa": "563",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (92d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (93d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -16735,7 +16735,7 @@
     "id_empresa": "574",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (92d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (93d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -17275,7 +17275,7 @@
     "id_empresa": "589",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (92d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (93d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -18262,7 +18262,7 @@
     "id_empresa": "617",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -18297,7 +18297,7 @@
     "id_empresa": "618",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -18367,7 +18367,7 @@
     "id_empresa": "620",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -18796,7 +18796,7 @@
     "id_empresa": "632",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -19467,7 +19467,7 @@
     "id_empresa": "650",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -19809,7 +19809,7 @@
     "id_empresa": "659",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20495,7 +20495,7 @@
     "id_empresa": "677",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20532,7 +20532,7 @@
     "id_empresa": "678",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20551,8 +20551,8 @@
     "estado": "Activo",
     "cod_ant": "1600",
     "domicilio": "CERRO BELDEVERE 72 VILLA LA ANGOSTURA Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "30/11/2026",
     "f_rgrl_lim": "",
     "rgrl_vencido": false,
     "rar": "SI",
@@ -20560,22 +20560,23 @@
     "depto": "LOS LAGOS",
     "zona_fria": true,
     "f_vis_lim": "27/09/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "30/11/2026",
+    "preventor": "ALEJANDRO RODRIGUEZ",
     "ref_nombre": "Javier Villano\n Vanina Chiachiarini\n Javier Casquero",
     "ref_mail": "javillano@neuquen.gov.ar, achiachiarini@neuquen.gov.ar, mcasquero@neuquen.gov.ar",
     "ref_tel": "2995786428",
     "nro_srt": "",
     "id_empresa": "679",
     "comentarios": "28/08/2026",
-    "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 30/11/2026",
     "kpi_tags": [
-      "vencidas",
+      "visitados",
+      "rgrl_si",
       "rar_si",
       "zona_fria",
-      "zona_fria_pend",
-      "sin_preventor"
+      "zona_fria_vis",
+      "prev_asignados"
     ]
   },
   {
@@ -20606,7 +20607,7 @@
     "id_empresa": "680",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20643,7 +20644,7 @@
     "id_empresa": "681",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20680,7 +20681,7 @@
     "id_empresa": "682",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20717,7 +20718,7 @@
     "id_empresa": "683",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20754,7 +20755,7 @@
     "id_empresa": "684",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20791,7 +20792,7 @@
     "id_empresa": "685",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20828,7 +20829,7 @@
     "id_empresa": "686",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20865,7 +20866,7 @@
     "id_empresa": "687",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20902,7 +20903,7 @@
     "id_empresa": "688",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -22398,7 +22399,7 @@
     "id_empresa": "730",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (63d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (64d)",
     "kpi_tags": [
       "vencidas",
       "sin_preventor"
@@ -22995,7 +22996,7 @@
     "id_empresa": "747",
     "comentarios": "03/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 03/10/2026 (57d)",
+    "estado_visita_label": "Vencida: 03/10/2026 (58d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -23066,10 +23067,10 @@
     "nro_srt": "",
     "id_empresa": "749",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -23101,10 +23102,10 @@
     "nro_srt": "",
     "id_empresa": "750",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -23241,10 +23242,10 @@
     "nro_srt": "",
     "id_empresa": "754",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -23311,10 +23312,10 @@
     "nro_srt": "",
     "id_empresa": "756",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -23591,10 +23592,10 @@
     "nro_srt": "",
     "id_empresa": "764",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -23696,10 +23697,10 @@
     "nro_srt": "",
     "id_empresa": "767",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -24204,29 +24205,29 @@
     "estado": "Activo",
     "cod_ant": "245",
     "domicilio": "AV DEL TRABAJO 1 CUTRAL CO Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "27/11/2026",
     "f_rgrl_lim": "31/10/2026",
-    "rgrl_vencido": true,
+    "rgrl_vencido": false,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "30/11/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "27/11/2026",
+    "preventor": "DIEGO CANALES",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "782",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 27/11/2026",
     "kpi_tags": [
-      "urgentes_nov",
-      "rgrl_vencidos",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -25971,10 +25972,10 @@
     "nro_srt": "",
     "id_empresa": "832",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -26041,10 +26042,10 @@
     "nro_srt": "",
     "id_empresa": "834",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -26076,10 +26077,10 @@
     "nro_srt": "",
     "id_empresa": "835",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -26181,10 +26182,10 @@
     "nro_srt": "",
     "id_empresa": "838",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -26321,10 +26322,10 @@
     "nro_srt": "",
     "id_empresa": "842",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -26601,10 +26602,10 @@
     "nro_srt": "",
     "id_empresa": "850",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -26636,10 +26637,10 @@
     "nro_srt": "",
     "id_empresa": "851",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -26671,10 +26672,10 @@
     "nro_srt": "",
     "id_empresa": "852",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -27371,10 +27372,10 @@
     "nro_srt": "",
     "id_empresa": "872",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -28001,10 +28002,10 @@
     "nro_srt": "",
     "id_empresa": "890",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -28666,10 +28667,10 @@
     "nro_srt": "",
     "id_empresa": "910",
     "comentarios": "30/09/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 30/11/2026",
+    "estado_visita": "vencida",
+    "estado_visita_label": "Vencida: 30/11/2026 (0d)",
     "kpi_tags": [
-      "urgentes_nov",
+      "vencidas",
       "rgrl_vencidos",
       "sin_preventor"
     ]
@@ -28792,7 +28793,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -28810,6 +28811,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -28928,8 +28930,8 @@
     "estado": "Activo",
     "cod_ant": "40",
     "domicilio": "AV SAN MARTIN 1115 PLOTTIER Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "30/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -28937,19 +28939,20 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "30/11/2026",
+    "preventor": "LUCRECIA CONTRERAS",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "918",
     "comentarios": "30/10/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 30/11/2026",
     "kpi_tags": [
-      "futuras",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -29452,8 +29455,8 @@
     "estado": "Activo",
     "cod_ant": "86",
     "domicilio": "PERITO F P MORENO 240 CUTRAL CO Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "27/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -29461,19 +29464,20 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "27/11/2026",
+    "preventor": "DIEGO CANALES",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "933",
     "comentarios": "30/10/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 27/11/2026",
     "kpi_tags": [
-      "futuras",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -29486,8 +29490,8 @@
     "estado": "Activo",
     "cod_ant": "89",
     "domicilio": "AV PRES GRAL J A ROCA 230 PLOTTIER Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "27/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -29495,19 +29499,20 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "27/11/2026",
+    "preventor": "LUCRECIA CONTRERAS",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "934",
     "comentarios": "30/10/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 27/11/2026",
     "kpi_tags": [
-      "futuras",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -29523,7 +29528,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -29541,6 +29546,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -29592,7 +29598,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "11/11/2026",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -29610,6 +29616,7 @@
     "estado_visita_label": "Efectuada: 11/11/2026",
     "kpi_tags": [
       "visitados",
+      "rgrl_vencidos",
       "prev_asignados"
     ]
   },
@@ -29833,8 +29840,8 @@
     "estado": "Activo",
     "cod_ant": "157",
     "domicilio": "ENTRE RIOS 0 PLAZA HUINCUL Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "27/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -29842,19 +29849,20 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "27/11/2026",
+    "preventor": "DIEGO CANALES",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "944",
     "comentarios": "30/10/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 27/11/2026",
     "kpi_tags": [
-      "futuras",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -30220,7 +30228,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -30238,6 +30246,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -30254,7 +30263,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -30272,6 +30281,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -30358,7 +30368,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -30376,6 +30386,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -30599,8 +30610,8 @@
     "estado": "Activo",
     "cod_ant": "278",
     "domicilio": "ALBERDI 527 PLOTTIER Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "27/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -30608,19 +30619,20 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "27/11/2026",
+    "preventor": "LUCRECIA CONTRERAS",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "966",
     "comentarios": "30/10/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 27/11/2026",
     "kpi_tags": [
-      "futuras",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -30741,7 +30753,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -30759,6 +30771,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -30842,8 +30855,8 @@
     "estado": "Activo",
     "cod_ant": "337",
     "domicilio": "ANTARTIDA ARGENTINA 0 PLAZA HUINCUL Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "27/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -30851,19 +30864,20 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "27/11/2026",
+    "preventor": "DIEGO CANALES",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "973",
     "comentarios": "30/10/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 27/11/2026",
     "kpi_tags": [
-      "futuras",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -31089,7 +31103,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -31107,6 +31121,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -31438,7 +31453,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -31456,6 +31471,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -31507,7 +31523,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -31525,6 +31541,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -31541,7 +31558,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -31559,6 +31576,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -31575,7 +31593,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -31593,6 +31611,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -31679,7 +31698,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -31697,6 +31716,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -31993,7 +32013,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -32011,6 +32031,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -32027,7 +32048,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -32045,6 +32066,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -32061,7 +32083,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -32079,6 +32101,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -32095,7 +32118,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -32113,6 +32136,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -32164,7 +32188,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -32182,6 +32206,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -32338,7 +32363,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -32356,6 +32381,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -32407,7 +32433,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -32425,6 +32451,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -32441,7 +32468,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -32459,6 +32486,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -32475,7 +32503,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -32493,6 +32521,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -32509,7 +32538,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -32527,6 +32556,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -32543,7 +32573,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -32561,6 +32591,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -32644,8 +32675,8 @@
     "estado": "Activo",
     "cod_ant": "1472",
     "domicilio": "PALHUEN 79 PLOTTIER Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "27/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -32653,19 +32684,20 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "27/11/2026",
+    "preventor": "LUCRECIA CONTRERAS",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "1025",
     "comentarios": "30/10/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 27/11/2026",
     "kpi_tags": [
-      "futuras",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -32996,7 +33028,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -33014,6 +33046,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -33030,7 +33063,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -33048,6 +33081,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -33064,7 +33098,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -33082,6 +33116,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -33378,7 +33413,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -33396,6 +33431,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -33692,7 +33728,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -33710,6 +33746,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -33726,7 +33763,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -33744,6 +33781,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -33757,8 +33795,8 @@
     "estado": "Activo",
     "cod_ant": "1633",
     "domicilio": "SANTA FE SUR 1300 PLOTTIER Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "28/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -33766,19 +33804,20 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "28/11/2026",
+    "preventor": "LUCRECIA CONTRERAS",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "1057",
     "comentarios": "30/10/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 28/11/2026",
     "kpi_tags": [
-      "futuras",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -33791,8 +33830,8 @@
     "estado": "Activo",
     "cod_ant": "1634",
     "domicilio": "-629897 PLOTTIER Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "27/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -33800,19 +33839,20 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "27/11/2026",
+    "preventor": "LUCRECIA CONTRERAS",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "1058",
     "comentarios": "30/10/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 27/11/2026",
     "kpi_tags": [
-      "futuras",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -33828,7 +33868,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -33846,6 +33886,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -33894,8 +33935,8 @@
     "estado": "Activo",
     "cod_ant": "1706",
     "domicilio": "GRAL ENRIQUE GODOY 1000 PLOTTIER Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "27/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -33903,19 +33944,20 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "27/11/2026",
+    "preventor": "LUCRECIA CONTRERAS",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "1061",
     "comentarios": "30/10/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 27/11/2026",
     "kpi_tags": [
-      "futuras",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -33966,7 +34008,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -33984,6 +34026,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -34032,8 +34075,8 @@
     "estado": "Activo",
     "cod_ant": "2127",
     "domicilio": "Buenos Aires Sur 348 PLOTTIER Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "27/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -34041,19 +34084,20 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "27/11/2026",
+    "preventor": "LUCRECIA CONTRERAS",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "1065",
     "comentarios": "30/10/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 27/11/2026",
     "kpi_tags": [
-      "futuras",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -34069,7 +34113,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -34087,6 +34131,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -34243,7 +34288,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -34261,6 +34306,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
@@ -34312,7 +34358,7 @@
     "rgrl": "NO",
     "f_rgrl_carga": "",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": false,
+    "rgrl_vencido": true,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -34330,6 +34376,7 @@
     "estado_visita_label": "Prog: 31/12/2026",
     "kpi_tags": [
       "futuras",
+      "rgrl_vencidos",
       "sin_preventor"
     ]
   },
