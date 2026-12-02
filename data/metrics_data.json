@@ -1,28 +1,28 @@
 {
-  "timestamp": "2026-11-30 18:19:43",
-  "total_padron": 1837,
-  "total_activos": 1663,
+  "timestamp": "2026-12-02 01:10:04",
+  "total_padron": 1848,
+  "total_activos": 1674,
   "total_bajas": 174,
-  "visitados": 882,
+  "visitados": 889,
   "visitas_fallidas": 0,
-  "pendientes": 781,
-  "pct_avance": 53.0,
-  "vencidas_criticas": 44,
-  "urgentes_nov26": 0,
-  "futuras_programadas": 737,
-  "rgrl_si": 884,
+  "pendientes": 785,
+  "pct_avance": 53.1,
+  "vencidas_criticas": 43,
+  "urgentes_nov26": 29,
+  "futuras_programadas": 713,
+  "rgrl_si": 891,
   "rgrl_pct": 53.2,
-  "rgrl_vencidos_pend": 60,
+  "rgrl_vencidos_pend": 54,
   "rar_si": 557,
-  "rar_pct": 33.5,
+  "rar_pct": 33.3,
   "total_expuestos": 15472,
   "svcc_si": 50,
   "svcc_pct": 3.0,
   "zona_fria_total": 209,
-  "zona_fria_vis": 64,
-  "zona_fria_pct": 30.6,
-  "sin_preventor": 782,
-  "prev_asignados": 881,
+  "zona_fria_vis": 65,
+  "zona_fria_pct": 31.1,
+  "sin_preventor": 786,
+  "prev_asignados": 888,
   "has_ref": 961,
   "has_mail": 961,
   "has_tel": 632,
@@ -38,18 +38,16 @@
     230,
     262,
     171,
-    138
+    145
   ],
   "crono_labels": [
-    "2026-12",
     "2027-01",
     "2027-02",
     "2027-03",
     "2027-04"
   ],
   "crono_values": [
-    35,
-    164,
+    175,
     157,
     153,
     228
@@ -57,69 +55,69 @@
   "organismos": [
     {
       "organismo": "CONSEJO PROVINCIAL DE EDUCACION (CPE)",
-      "total": 690,
-      "visitados": 308,
-      "pendientes": 382,
-      "pct_avance": 44.6,
+      "total": 691,
+      "visitados": 314,
+      "pendientes": 377,
+      "pct_avance": 45.4,
       "vencidas": 13,
-      "urgentes_nov": 0,
-      "rgrl_pct": 44.5,
+      "urgentes_nov": 28,
+      "rgrl_pct": 45.3,
       "rar_pct": 11.7
     },
     {
       "organismo": "MINISTERIO DE SALUD",
-      "total": 235,
+      "total": 237,
       "visitados": 187,
-      "pendientes": 48,
-      "pct_avance": 79.6,
+      "pendientes": 50,
+      "pct_avance": 78.9,
       "vencidas": 5,
       "urgentes_nov": 0,
-      "rgrl_pct": 79.6,
-      "rar_pct": 69.4
+      "rgrl_pct": 78.9,
+      "rar_pct": 68.8
     },
     {
       "organismo": "POLICIA DE LA PROVINCIA",
-      "total": 170,
+      "total": 171,
       "visitados": 96,
-      "pendientes": 74,
-      "pct_avance": 56.5,
+      "pendientes": 75,
+      "pct_avance": 56.1,
       "vencidas": 4,
       "urgentes_nov": 0,
-      "rgrl_pct": 56.5,
+      "rgrl_pct": 56.1,
       "rar_pct": 3.5
     },
     {
       "organismo": "MINISTERIO DE TRABAJO Y DESARROLLO HUMANO",
-      "total": 121,
+      "total": 123,
       "visitados": 55,
-      "pendientes": 66,
-      "pct_avance": 45.5,
+      "pendientes": 68,
+      "pct_avance": 44.7,
       "vencidas": 4,
       "urgentes_nov": 0,
-      "rgrl_pct": 47.1,
-      "rar_pct": 45.5
+      "rgrl_pct": 46.3,
+      "rar_pct": 44.7
     },
     {
       "organismo": "PRESIDENCIA EPAS",
       "total": 108,
-      "visitados": 70,
-      "pendientes": 38,
-      "pct_avance": 64.8,
-      "vencidas": 3,
+      "visitados": 71,
+      "pendientes": 37,
+      "pct_avance": 65.7,
+      "vencidas": 2,
       "urgentes_nov": 0,
-      "rgrl_pct": 64.8,
+      "rgrl_pct": 65.7,
       "rar_pct": 67.6
     },
     {
       "organismo": "MINISTERIO DE GOBIERNO, MUJERES Y DERECHOS HUMANOS",
-      "total": 76,
+      "total": 79,
       "visitados": 63,
-      "pendientes": 13,
-      "pct_avance": 82.9,
+      "pendientes": 16,
+      "pct_avance": 79.7,
       "vencidas": 0,
-      "urgentes_nov": 0,
-      "rgrl_pct": 82.9,
-      "rar_pct": 80.3
+      "urgentes_nov": 1,
+      "rgrl_pct": 79.7,
+      "rar_pct": 77.2
     },
     {
       "organismo": "MINISTERIO DE SEGURIDAD",
@@ -156,14 +154,14 @@
     },
     {
       "organismo": "PRESIDENCIA DEL ENTE PROVINCIAL DE TERMAS (EPROTEN)",
-      "total": 26,
+      "total": 27,
       "visitados": 0,
-      "pendientes": 26,
+      "pendientes": 27,
       "pct_avance": 0.0,
       "vencidas": 10,
       "urgentes_nov": 0,
-      "rgrl_pct": 3.8,
-      "rar_pct": 38.5
+      "rgrl_pct": 3.7,
+      "rar_pct": 37.0
     },
     {
       "organismo": "MINISTERIO DE JUVENTUD, DEPORTES Y CULTURA",
@@ -189,14 +187,14 @@
     },
     {
       "organismo": "MINISTERIO DE TURISMO,AMBIENTE Y RECURSOS NATURALES",
-      "total": 19,
+      "total": 20,
       "visitados": 11,
-      "pendientes": 8,
-      "pct_avance": 57.9,
+      "pendientes": 9,
+      "pct_avance": 55.0,
       "vencidas": 1,
       "urgentes_nov": 0,
-      "rgrl_pct": 57.9,
-      "rar_pct": 63.2
+      "rgrl_pct": 55.0,
+      "rar_pct": 60.0
     },
     {
       "organismo": "INSTITUTO PROVINCIAL DE VIVIENDA Y URBANISMO (IPVU)",
@@ -345,15 +343,15 @@
   "preventores": [
     {
       "preventor": "EMANUEL VALDERRAMA",
-      "asignados": 262,
-      "visitados": 261,
+      "asignados": 264,
+      "visitados": 263,
       "pendientes": 1,
       "pct_completado": 99.6
     },
     {
       "preventor": "LUCRECIA CONTRERAS",
-      "asignados": 164,
-      "visitados": 163,
+      "asignados": 168,
+      "visitados": 167,
       "pendientes": 1,
       "pct_completado": 99.4
     },
@@ -373,8 +371,8 @@
     },
     {
       "preventor": "ALEJANDRO RODRIGUEZ",
-      "asignados": 75,
-      "visitados": 75,
+      "asignados": 76,
+      "visitados": 76,
       "pendientes": 0,
       "pct_completado": 100.0
     },
@@ -424,10 +422,10 @@
   "departamentos": [
     {
       "departamento": "CONFLUENCIA",
-      "total": 843,
-      "visitados": 619,
-      "pendientes": 224,
-      "pct_avance": 73.4
+      "total": 854,
+      "visitados": 625,
+      "pendientes": 229,
+      "pct_avance": 73.2
     },
     {
       "departamento": "ZAPALA",
@@ -488,9 +486,9 @@
     {
       "departamento": "LOS LAGOS",
       "total": 45,
-      "visitados": 18,
-      "pendientes": 27,
-      "pct_avance": 40.0
+      "visitados": 19,
+      "pendientes": 26,
+      "pct_avance": 42.2
     },
     {
       "departamento": "LONCOPUE",
@@ -605,22 +603,22 @@
         "depto": "#N/A"
       },
       {
-        "id": 1563,
+        "id": 1648,
         "nombre": "CENTRO DE SALUD ENF M ROCA",
         "depto": "#N/A"
       },
       {
-        "id": 1605,
+        "id": 1660,
         "nombre": "CPC - SAN LORENZO SUR",
         "depto": "#N/A"
       },
       {
-        "id": 1623,
+        "id": 1666,
         "nombre": "SECRETARÃA DE DESARROLLO COMUNITARIO DE AREAS RURALES E INCLUCIÃ“N",
         "depto": "#N/A"
       },
       {
-        "id": 1630,
+        "id": 1668,
         "nombre": "ESCUELA PRIMARIA NRO 164- EI EP EE",
         "depto": "#N/A"
       }
@@ -653,6 +651,50 @@
       {
         "id": 961,
         "nombre": "Registro Civil 7ma sección oficina 2964"
+      },
+      {
+        "id": 1124,
+        "nombre": "POLICIA - DESTACAMENTO MARI MENUCO"
+      },
+      {
+        "id": 1125,
+        "nombre": "POLO INTEGRAL DE LAS MUJERES Y DIVERSIDADES"
+      },
+      {
+        "id": 1126,
+        "nombre": "Casa integral de mujeres Ivana y Mayka Rosales Plottier"
+      },
+      {
+        "id": 1127,
+        "nombre": "CPE-SEDE SUPERVISIÓN-SEDE AULAS SATELITES"
+      },
+      {
+        "id": 1128,
+        "nombre": "REGISTRO CIVIL SECCION 1597"
+      },
+      {
+        "id": 1129,
+        "nombre": "PUESTO SANITARIO LOS GUAÑACOS"
+      },
+      {
+        "id": 1130,
+        "nombre": "DCF Los Bajitos"
+      },
+      {
+        "id": 1131,
+        "nombre": "Dirección de Centros de Fortalecimiento Familiar"
+      },
+      {
+        "id": 1132,
+        "nombre": "Centro Termal Neuquen"
+      },
+      {
+        "id": 1133,
+        "nombre": "Consultorios Externos de Especialidades Médicas (Ex Huemul)"
+      },
+      {
+        "id": 1134,
+        "nombre": "ESTACIÓN BIOLÓGICA"
       }
     ],
     "sin_fecha_cronograma": [
@@ -680,6 +722,6 @@
         ]
       }
     ],
-    "total_alertas": 22
+    "total_alertas": 33
   }
 }
