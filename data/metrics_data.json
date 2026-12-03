@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-02 01:10:04",
+  "timestamp": "2026-12-03 06:12:00",
   "total_padron": 1848,
   "total_activos": 1674,
   "total_bajas": 174,
-  "visitados": 889,
+  "visitados": 890,
   "visitas_fallidas": 0,
-  "pendientes": 785,
-  "pct_avance": 53.1,
+  "pendientes": 784,
+  "pct_avance": 53.2,
   "vencidas_criticas": 43,
-  "urgentes_nov26": 29,
+  "urgentes_nov26": 28,
   "futuras_programadas": 713,
   "rgrl_si": 891,
   "rgrl_pct": 53.2,
@@ -21,8 +21,8 @@
   "zona_fria_total": 209,
   "zona_fria_vis": 65,
   "zona_fria_pct": 31.1,
-  "sin_preventor": 786,
-  "prev_asignados": 888,
+  "sin_preventor": 785,
+  "prev_asignados": 889,
   "has_ref": 961,
   "has_mail": 961,
   "has_tel": 632,
@@ -31,14 +31,16 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
   "hist_values": [
     81,
     230,
     262,
     171,
-    145
+    145,
+    1
   ],
   "crono_labels": [
     "2027-01",
@@ -111,11 +113,11 @@
     {
       "organismo": "MINISTERIO DE GOBIERNO, MUJERES Y DERECHOS HUMANOS",
       "total": 79,
-      "visitados": 63,
-      "pendientes": 16,
-      "pct_avance": 79.7,
+      "visitados": 64,
+      "pendientes": 15,
+      "pct_avance": 81.0,
       "vencidas": 0,
-      "urgentes_nov": 1,
+      "urgentes_nov": 0,
       "rgrl_pct": 79.7,
       "rar_pct": 77.2
     },
@@ -343,8 +345,8 @@
   "preventores": [
     {
       "preventor": "EMANUEL VALDERRAMA",
-      "asignados": 264,
-      "visitados": 263,
+      "asignados": 265,
+      "visitados": 264,
       "pendientes": 1,
       "pct_completado": 99.6
     },
@@ -423,9 +425,9 @@
     {
       "departamento": "CONFLUENCIA",
       "total": 854,
-      "visitados": 625,
-      "pendientes": 229,
-      "pct_avance": 73.2
+      "visitados": 626,
+      "pendientes": 228,
+      "pct_avance": 73.3
     },
     {
       "departamento": "ZAPALA",
