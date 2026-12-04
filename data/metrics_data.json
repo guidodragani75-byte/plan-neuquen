@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-03 06:12:00",
+  "timestamp": "2026-12-04 14:18:32",
   "total_padron": 1848,
   "total_activos": 1674,
   "total_bajas": 174,
-  "visitados": 890,
+  "visitados": 891,
   "visitas_fallidas": 0,
-  "pendientes": 784,
+  "pendientes": 783,
   "pct_avance": 53.2,
-  "vencidas_criticas": 43,
+  "vencidas_criticas": 42,
   "urgentes_nov26": 28,
   "futuras_programadas": 713,
-  "rgrl_si": 891,
-  "rgrl_pct": 53.2,
-  "rgrl_vencidos_pend": 54,
+  "rgrl_si": 892,
+  "rgrl_pct": 53.3,
+  "rgrl_vencidos_pend": 53,
   "rar_si": 557,
   "rar_pct": 33.3,
   "total_expuestos": 15472,
@@ -21,11 +21,11 @@
   "zona_fria_total": 209,
   "zona_fria_vis": 65,
   "zona_fria_pct": 31.1,
-  "sin_preventor": 785,
-  "prev_asignados": 889,
-  "has_ref": 961,
-  "has_mail": 961,
-  "has_tel": 632,
+  "sin_preventor": 720,
+  "prev_asignados": 954,
+  "has_ref": 1134,
+  "has_mail": 1132,
+  "has_tel": 803,
   "hist_labels": [
     "2026-07",
     "2026-08",
@@ -40,7 +40,7 @@
     262,
     171,
     145,
-    1
+    2
   ],
   "crono_labels": [
     "2027-01",
@@ -91,12 +91,12 @@
     {
       "organismo": "MINISTERIO DE TRABAJO Y DESARROLLO HUMANO",
       "total": 123,
-      "visitados": 55,
-      "pendientes": 68,
-      "pct_avance": 44.7,
-      "vencidas": 4,
+      "visitados": 56,
+      "pendientes": 67,
+      "pct_avance": 45.5,
+      "vencidas": 3,
       "urgentes_nov": 0,
-      "rgrl_pct": 46.3,
+      "rgrl_pct": 47.2,
       "rar_pct": 44.7
     },
     {
@@ -373,8 +373,8 @@
     },
     {
       "preventor": "ALEJANDRO RODRIGUEZ",
-      "asignados": 76,
-      "visitados": 76,
+      "asignados": 77,
+      "visitados": 77,
       "pendientes": 0,
       "pct_completado": 100.0
     },
@@ -401,17 +401,24 @@
     },
     {
       "preventor": "OSCAR ACEVEDO",
-      "asignados": 16,
+      "asignados": 37,
       "visitados": 16,
-      "pendientes": 0,
-      "pct_completado": 100.0
+      "pendientes": 21,
+      "pct_completado": 43.2
     },
     {
       "preventor": "DAIANA RAVETTI",
-      "asignados": 15,
+      "asignados": 32,
       "visitados": 15,
-      "pendientes": 0,
-      "pct_completado": 100.0
+      "pendientes": 17,
+      "pct_completado": 46.9
+    },
+    {
+      "preventor": "TAMARA CHIDIAK",
+      "asignados": 26,
+      "visitados": 0,
+      "pendientes": 26,
+      "pct_completado": 0.0
     },
     {
       "preventor": "LAUTARO FUENTEALBA",
@@ -425,9 +432,9 @@
     {
       "departamento": "CONFLUENCIA",
       "total": 854,
-      "visitados": 626,
-      "pendientes": 228,
-      "pct_avance": 73.3
+      "visitados": 627,
+      "pendientes": 227,
+      "pct_avance": 73.4
     },
     {
       "departamento": "ZAPALA",
@@ -605,22 +612,22 @@
         "depto": "#N/A"
       },
       {
-        "id": 1648,
+        "id": 1646,
         "nombre": "CENTRO DE SALUD ENF M ROCA",
         "depto": "#N/A"
       },
       {
-        "id": 1660,
+        "id": 1658,
         "nombre": "CPC - SAN LORENZO SUR",
         "depto": "#N/A"
       },
       {
-        "id": 1666,
+        "id": 1664,
         "nombre": "SECRETARÃA DE DESARROLLO COMUNITARIO DE AREAS RURALES E INCLUCIÃ“N",
         "depto": "#N/A"
       },
       {
-        "id": 1668,
+        "id": 1666,
         "nombre": "ESCUELA PRIMARIA NRO 164- EI EP EE",
         "depto": "#N/A"
       }
