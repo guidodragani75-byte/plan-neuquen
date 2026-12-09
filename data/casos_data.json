@@ -1396,7 +1396,7 @@
     "ref_nombre": "Diaz Lucrecia",
     "ref_mail": "mldiaz@neuquen.gov.ar\n seguridadehigienesalud@gmail.com",
     "ref_tel": "",
-    "nro_srt": "",
+    "nro_srt": "04/12/2026",
     "id_empresa": "140",
     "comentarios": "05/07/2026",
     "estado_visita": "efectuada",
@@ -6178,7 +6178,7 @@
     "id_empresa": "273",
     "comentarios": "13/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 12/08/2026 (118d)",
+    "estado_visita_label": "Vencida: 12/08/2026 (119d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_si",
@@ -9707,7 +9707,7 @@
     "id_empresa": "373",
     "comentarios": "13/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 12/08/2026 (118d)",
+    "estado_visita_label": "Vencida: 12/08/2026 (119d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_si",
@@ -10211,7 +10211,7 @@
     "id_empresa": "387",
     "comentarios": "13/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 12/08/2026 (118d)",
+    "estado_visita_label": "Vencida: 12/08/2026 (119d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_si",
@@ -14138,7 +14138,7 @@
     "id_empresa": "501",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (101d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (102d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -14462,7 +14462,7 @@
     "id_empresa": "510",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (101d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (102d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -16376,7 +16376,7 @@
     "id_empresa": "563",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (101d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (102d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -16735,7 +16735,7 @@
     "id_empresa": "574",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (101d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (102d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -17275,7 +17275,7 @@
     "id_empresa": "589",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (101d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (102d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -18262,7 +18262,7 @@
     "id_empresa": "617",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -18297,7 +18297,7 @@
     "id_empresa": "618",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -18367,7 +18367,7 @@
     "id_empresa": "620",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -18796,7 +18796,7 @@
     "id_empresa": "632",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -19467,7 +19467,7 @@
     "id_empresa": "650",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -19809,7 +19809,7 @@
     "id_empresa": "659",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20533,7 +20533,7 @@
     "id_empresa": "678",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20608,7 +20608,7 @@
     "id_empresa": "680",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20645,7 +20645,7 @@
     "id_empresa": "681",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20682,7 +20682,7 @@
     "id_empresa": "682",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20719,7 +20719,7 @@
     "id_empresa": "683",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20756,7 +20756,7 @@
     "id_empresa": "684",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20793,7 +20793,7 @@
     "id_empresa": "685",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20830,7 +20830,7 @@
     "id_empresa": "686",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20867,7 +20867,7 @@
     "id_empresa": "687",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20904,7 +20904,7 @@
     "id_empresa": "688",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -22400,7 +22400,7 @@
     "id_empresa": "730",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (72d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (73d)",
     "kpi_tags": [
       "vencidas",
       "sin_preventor"
@@ -22997,7 +22997,7 @@
     "id_empresa": "747",
     "comentarios": "03/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 03/10/2026 (66d)",
+    "estado_visita_label": "Vencida: 03/10/2026 (67d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -23069,7 +23069,7 @@
     "id_empresa": "749",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -23104,7 +23104,7 @@
     "id_empresa": "750",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -23244,7 +23244,7 @@
     "id_empresa": "754",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -23314,7 +23314,7 @@
     "id_empresa": "756",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -23594,7 +23594,7 @@
     "id_empresa": "764",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -23699,7 +23699,7 @@
     "id_empresa": "767",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -25974,7 +25974,7 @@
     "id_empresa": "832",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26044,7 +26044,7 @@
     "id_empresa": "834",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26079,7 +26079,7 @@
     "id_empresa": "835",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26184,7 +26184,7 @@
     "id_empresa": "838",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26324,7 +26324,7 @@
     "id_empresa": "842",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26604,7 +26604,7 @@
     "id_empresa": "850",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26639,7 +26639,7 @@
     "id_empresa": "851",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26674,7 +26674,7 @@
     "id_empresa": "852",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -27374,7 +27374,7 @@
     "id_empresa": "872",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -28004,7 +28004,7 @@
     "id_empresa": "890",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (8d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (9d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -28897,7 +28897,7 @@
     "cod_ant": "33",
     "domicilio": "DR GREGORIO ALVAREZ 55 VISTA ALEGRE SUR Neuquen",
     "rgrl": "SI",
-    "f_rgrl_carga": "12/11/2026",
+    "f_rgrl_carga": "19/11/2026",
     "f_rgrl_lim": "30/11/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -28905,7 +28905,7 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "12/11/2026",
+    "f_vis": "19/11/2026",
     "preventor": "LUCRECIA CONTRERAS",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
@@ -28914,7 +28914,7 @@
     "id_empresa": "917",
     "comentarios": "30/10/2026",
     "estado_visita": "efectuada",
-    "estado_visita_label": "Efectuada: 12/11/2026",
+    "estado_visita_label": "Efectuada: 19/11/2026",
     "kpi_tags": [
       "visitados",
       "rgrl_si",
@@ -37020,9 +37020,9 @@
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
     "preventor": "",
-    "ref_nombre": "En espera por renuncia del Referente de Seg e Hig",
-    "ref_mail": "",
-    "ref_tel": "",
+    "ref_nombre": "Zuñiga Vanesa Lourdes\n Amarante Nicolas",
+    "ref_mail": "rrhheproten@neuquen.gov.ar\n pnamarante@neuquen.gov.ar",
+    "ref_tel": "2995336317 (Zuñiga Vanesa)",
     "nro_srt": "",
     "id_empresa": "1151",
     "comentarios": "30/11/2026",
@@ -37563,7 +37563,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -37574,7 +37574,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -37665,7 +37665,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -37676,7 +37676,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -37699,7 +37699,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -37710,7 +37710,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -37733,7 +37733,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -37744,7 +37744,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -37767,7 +37767,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -37778,7 +37778,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -37835,7 +37835,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -37846,7 +37846,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -37869,7 +37869,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -37880,7 +37880,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -37937,7 +37937,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -37948,7 +37948,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -38005,7 +38005,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -38016,7 +38016,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -38243,7 +38243,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -38254,7 +38254,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -38277,7 +38277,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -38288,7 +38288,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -38753,7 +38753,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -38764,7 +38764,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -38855,7 +38855,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -38866,7 +38866,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -38889,7 +38889,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -38900,7 +38900,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -38923,7 +38923,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -38934,7 +38934,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -38957,7 +38957,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -38968,7 +38968,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -38991,7 +38991,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -39002,7 +39002,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -39025,7 +39025,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -39036,7 +39036,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -39093,7 +39093,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -39104,7 +39104,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -39127,7 +39127,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -39138,7 +39138,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -39195,7 +39195,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -39206,7 +39206,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -39229,7 +39229,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -39240,7 +39240,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -39263,7 +39263,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -39274,7 +39274,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -39399,7 +39399,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -39410,7 +39410,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -39467,7 +39467,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -39478,7 +39478,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -39501,7 +39501,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -39512,7 +39512,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -39569,7 +39569,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -39580,7 +39580,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -40182,9 +40182,9 @@
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
     "preventor": "",
-    "ref_nombre": "En espera por renuncia del Referente de Seg e Hig",
-    "ref_mail": "",
-    "ref_tel": "",
+    "ref_nombre": "Videla Diego Gustavo\n Amarante Nicolas",
+    "ref_mail": "dptopersonalnqn@neuquen.gov.ar\n pnamarante@neuquen.gov.ar",
+    "ref_tel": "2995813026 (Videla Diego)",
     "nro_srt": "",
     "id_empresa": "1244",
     "comentarios": "01/12/2026",

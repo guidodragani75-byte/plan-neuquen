@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08 17:38:28",
+  "timestamp": "2026-12-09 19:57:23",
   "total_padron": 1848,
   "total_activos": 1674,
   "total_bajas": 174,
@@ -21,11 +21,11 @@
   "zona_fria_total": 209,
   "zona_fria_vis": 65,
   "zona_fria_pct": 31.1,
-  "sin_preventor": 720,
-  "prev_asignados": 954,
+  "sin_preventor": 693,
+  "prev_asignados": 981,
   "has_ref": 1134,
-  "has_mail": 1132,
-  "has_tel": 803,
+  "has_mail": 1134,
+  "has_tel": 805,
   "hist_labels": [
     "2026-07",
     "2026-08",
@@ -412,6 +412,13 @@
       "visitados": 15,
       "pendientes": 17,
       "pct_completado": 46.9
+    },
+    {
+      "preventor": "JESICA VALENZUELA",
+      "asignados": 27,
+      "visitados": 0,
+      "pendientes": 27,
+      "pct_completado": 0.0
     },
     {
       "preventor": "TAMARA CHIDIAK",
