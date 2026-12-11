@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10 21:56:51",
+  "timestamp": "2026-12-11 22:50:37",
   "total_padron": 1848,
   "total_activos": 1673,
   "total_bajas": 175,
@@ -25,7 +25,7 @@
   "prev_asignados": 980,
   "has_ref": 1133,
   "has_mail": 1133,
-  "has_tel": 804,
+  "has_tel": 805,
   "hist_labels": [
     "2026-07",
     "2026-08",
