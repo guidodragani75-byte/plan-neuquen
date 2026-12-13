@@ -1,31 +1,31 @@
 {
-  "timestamp": "2026-12-12 21:32:14",
+  "timestamp": "2026-12-13 20:53:10",
   "total_padron": 1848,
-  "total_activos": 1673,
-  "total_bajas": 175,
+  "total_activos": 1670,
+  "total_bajas": 178,
   "visitados": 890,
   "visitas_fallidas": 0,
-  "pendientes": 783,
-  "pct_avance": 53.2,
+  "pendientes": 780,
+  "pct_avance": 53.3,
   "vencidas_criticas": 42,
-  "urgentes_nov26": 28,
+  "urgentes_nov26": 25,
   "futuras_programadas": 713,
   "rgrl_si": 891,
-  "rgrl_pct": 53.3,
-  "rgrl_vencidos_pend": 53,
+  "rgrl_pct": 53.4,
+  "rgrl_vencidos_pend": 50,
   "rar_si": 557,
-  "rar_pct": 33.3,
+  "rar_pct": 33.4,
   "total_expuestos": 15472,
   "svcc_si": 50,
   "svcc_pct": 3.0,
   "zona_fria_total": 209,
   "zona_fria_vis": 65,
   "zona_fria_pct": 31.1,
-  "sin_preventor": 693,
+  "sin_preventor": 690,
   "prev_asignados": 980,
-  "has_ref": 1133,
-  "has_mail": 1133,
-  "has_tel": 805,
+  "has_ref": 1130,
+  "has_mail": 1130,
+  "has_tel": 802,
   "hist_labels": [
     "2026-07",
     "2026-08",
@@ -57,14 +57,14 @@
   "organismos": [
     {
       "organismo": "CONSEJO PROVINCIAL DE EDUCACION (CPE)",
-      "total": 690,
+      "total": 687,
       "visitados": 313,
-      "pendientes": 377,
-      "pct_avance": 45.4,
+      "pendientes": 374,
+      "pct_avance": 45.6,
       "vencidas": 13,
-      "urgentes_nov": 28,
-      "rgrl_pct": 45.2,
-      "rar_pct": 11.7
+      "urgentes_nov": 25,
+      "rgrl_pct": 45.4,
+      "rar_pct": 11.8
     },
     {
       "organismo": "MINISTERIO DE SALUD",
@@ -438,10 +438,10 @@
   "departamentos": [
     {
       "departamento": "CONFLUENCIA",
-      "total": 853,
+      "total": 850,
       "visitados": 626,
-      "pendientes": 227,
-      "pct_avance": 73.4
+      "pendientes": 224,
+      "pct_avance": 73.6
     },
     {
       "departamento": "ZAPALA",
@@ -619,22 +619,22 @@
         "depto": "#N/A"
       },
       {
-        "id": 1645,
+        "id": 1642,
         "nombre": "CENTRO DE SALUD ENF M ROCA",
         "depto": "#N/A"
       },
       {
-        "id": 1657,
+        "id": 1654,
         "nombre": "CPC - SAN LORENZO SUR",
         "depto": "#N/A"
       },
       {
-        "id": 1663,
+        "id": 1660,
         "nombre": "SECRETARÃA DE DESARROLLO COMUNITARIO DE AREAS RURALES E INCLUCIÃ“N",
         "depto": "#N/A"
       },
       {
-        "id": 1665,
+        "id": 1662,
         "nombre": "ESCUELA PRIMARIA NRO 164- EI EP EE",
         "depto": "#N/A"
       }
@@ -665,51 +665,51 @@
         "nombre": "Subsecretaria de Derechos Humano"
       },
       {
-        "id": 960,
+        "id": 957,
         "nombre": "Registro Civil 7ma sección oficina 2964"
       },
       {
-        "id": 1123,
+        "id": 1120,
         "nombre": "POLICIA - DESTACAMENTO MARI MENUCO"
       },
       {
-        "id": 1124,
+        "id": 1121,
         "nombre": "POLO INTEGRAL DE LAS MUJERES Y DIVERSIDADES"
       },
       {
-        "id": 1125,
+        "id": 1122,
         "nombre": "Casa integral de mujeres Ivana y Mayka Rosales Plottier"
       },
       {
-        "id": 1126,
+        "id": 1123,
         "nombre": "CPE-SEDE SUPERVISIÓN-SEDE AULAS SATELITES"
       },
       {
-        "id": 1127,
+        "id": 1124,
         "nombre": "REGISTRO CIVIL SECCION 1597"
       },
       {
-        "id": 1128,
+        "id": 1125,
         "nombre": "PUESTO SANITARIO LOS GUAÑACOS"
       },
       {
-        "id": 1129,
+        "id": 1126,
         "nombre": "DCF Los Bajitos"
       },
       {
-        "id": 1130,
+        "id": 1127,
         "nombre": "Dirección de Centros de Fortalecimiento Familiar"
       },
       {
-        "id": 1131,
+        "id": 1128,
         "nombre": "Centro Termal Neuquen"
       },
       {
-        "id": 1132,
+        "id": 1129,
         "nombre": "Consultorios Externos de Especialidades Médicas (Ex Huemul)"
       },
       {
-        "id": 1133,
+        "id": 1130,
         "nombre": "ESTACIÓN BIOLÓGICA"
       }
     ],
