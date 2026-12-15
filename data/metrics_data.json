@@ -1,31 +1,31 @@
 {
-  "timestamp": "2026-12-13 20:53:10",
+  "timestamp": "2026-12-15 00:29:32",
   "total_padron": 1848,
-  "total_activos": 1670,
-  "total_bajas": 178,
-  "visitados": 890,
+  "total_activos": 1665,
+  "total_bajas": 183,
+  "visitados": 891,
   "visitas_fallidas": 0,
-  "pendientes": 780,
-  "pct_avance": 53.3,
+  "pendientes": 774,
+  "pct_avance": 53.5,
   "vencidas_criticas": 42,
-  "urgentes_nov26": 25,
-  "futuras_programadas": 713,
-  "rgrl_si": 891,
-  "rgrl_pct": 53.4,
-  "rgrl_vencidos_pend": 50,
+  "urgentes_nov26": 20,
+  "futuras_programadas": 712,
+  "rgrl_si": 892,
+  "rgrl_pct": 53.6,
+  "rgrl_vencidos_pend": 45,
   "rar_si": 557,
-  "rar_pct": 33.4,
+  "rar_pct": 33.5,
   "total_expuestos": 15472,
   "svcc_si": 50,
   "svcc_pct": 3.0,
   "zona_fria_total": 209,
   "zona_fria_vis": 65,
   "zona_fria_pct": 31.1,
-  "sin_preventor": 690,
-  "prev_asignados": 980,
-  "has_ref": 1130,
-  "has_mail": 1130,
-  "has_tel": 802,
+  "sin_preventor": 688,
+  "prev_asignados": 977,
+  "has_ref": 1125,
+  "has_mail": 1125,
+  "has_tel": 797,
   "hist_labels": [
     "2026-07",
     "2026-08",
@@ -40,7 +40,7 @@
     262,
     170,
     145,
-    2
+    3
   ],
   "crono_labels": [
     "2027-01",
@@ -49,7 +49,7 @@
     "2027-04"
   ],
   "crono_values": [
-    175,
+    174,
     157,
     153,
     228
@@ -57,14 +57,14 @@
   "organismos": [
     {
       "organismo": "CONSEJO PROVINCIAL DE EDUCACION (CPE)",
-      "total": 687,
-      "visitados": 313,
-      "pendientes": 374,
-      "pct_avance": 45.6,
+      "total": 682,
+      "visitados": 314,
+      "pendientes": 368,
+      "pct_avance": 46.0,
       "vencidas": 13,
-      "urgentes_nov": 25,
-      "rgrl_pct": 45.4,
-      "rar_pct": 11.8
+      "urgentes_nov": 20,
+      "rgrl_pct": 45.9,
+      "rar_pct": 11.9
     },
     {
       "organismo": "MINISTERIO DE SALUD",
@@ -401,17 +401,17 @@
     },
     {
       "preventor": "OSCAR ACEVEDO",
-      "asignados": 36,
-      "visitados": 16,
-      "pendientes": 20,
-      "pct_completado": 44.4
+      "asignados": 35,
+      "visitados": 17,
+      "pendientes": 18,
+      "pct_completado": 48.6
     },
     {
       "preventor": "DAIANA RAVETTI",
-      "asignados": 32,
+      "asignados": 30,
       "visitados": 15,
-      "pendientes": 17,
-      "pct_completado": 46.9
+      "pendientes": 15,
+      "pct_completado": 50.0
     },
     {
       "preventor": "JESICA VALENZUELA",
@@ -438,10 +438,10 @@
   "departamentos": [
     {
       "departamento": "CONFLUENCIA",
-      "total": 850,
-      "visitados": 626,
-      "pendientes": 224,
-      "pct_avance": 73.6
+      "total": 845,
+      "visitados": 627,
+      "pendientes": 218,
+      "pct_avance": 74.2
     },
     {
       "departamento": "ZAPALA",
@@ -619,22 +619,22 @@
         "depto": "#N/A"
       },
       {
-        "id": 1642,
+        "id": 1637,
         "nombre": "CENTRO DE SALUD ENF M ROCA",
         "depto": "#N/A"
       },
       {
-        "id": 1654,
+        "id": 1649,
         "nombre": "CPC - SAN LORENZO SUR",
         "depto": "#N/A"
       },
       {
-        "id": 1660,
+        "id": 1655,
         "nombre": "SECRETARÃA DE DESARROLLO COMUNITARIO DE AREAS RURALES E INCLUCIÃ“N",
         "depto": "#N/A"
       },
       {
-        "id": 1662,
+        "id": 1657,
         "nombre": "ESCUELA PRIMARIA NRO 164- EI EP EE",
         "depto": "#N/A"
       }
@@ -665,51 +665,51 @@
         "nombre": "Subsecretaria de Derechos Humano"
       },
       {
-        "id": 957,
+        "id": 952,
         "nombre": "Registro Civil 7ma sección oficina 2964"
       },
       {
-        "id": 1120,
+        "id": 1115,
         "nombre": "POLICIA - DESTACAMENTO MARI MENUCO"
       },
       {
-        "id": 1121,
+        "id": 1116,
         "nombre": "POLO INTEGRAL DE LAS MUJERES Y DIVERSIDADES"
       },
       {
-        "id": 1122,
+        "id": 1117,
         "nombre": "Casa integral de mujeres Ivana y Mayka Rosales Plottier"
       },
       {
-        "id": 1123,
+        "id": 1118,
         "nombre": "CPE-SEDE SUPERVISIÓN-SEDE AULAS SATELITES"
       },
       {
-        "id": 1124,
+        "id": 1119,
         "nombre": "REGISTRO CIVIL SECCION 1597"
       },
       {
-        "id": 1125,
+        "id": 1120,
         "nombre": "PUESTO SANITARIO LOS GUAÑACOS"
       },
       {
-        "id": 1126,
+        "id": 1121,
         "nombre": "DCF Los Bajitos"
       },
       {
-        "id": 1127,
+        "id": 1122,
         "nombre": "Dirección de Centros de Fortalecimiento Familiar"
       },
       {
-        "id": 1128,
+        "id": 1123,
         "nombre": "Centro Termal Neuquen"
       },
       {
-        "id": 1129,
+        "id": 1124,
         "nombre": "Consultorios Externos de Especialidades Médicas (Ex Huemul)"
       },
       {
-        "id": 1130,
+        "id": 1125,
         "nombre": "ESTACIÓN BIOLÓGICA"
       }
     ],
