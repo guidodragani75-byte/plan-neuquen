@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-16 01:53:32",
+  "timestamp": "2026-12-16 16:40:56",
   "total_padron": 1848,
-  "total_activos": 1665,
-  "total_bajas": 183,
+  "total_activos": 1664,
+  "total_bajas": 184,
   "visitados": 891,
   "visitas_fallidas": 0,
-  "pendientes": 774,
+  "pendientes": 773,
   "pct_avance": 53.5,
   "vencidas_criticas": 42,
   "urgentes_nov26": 20,
-  "futuras_programadas": 712,
+  "futuras_programadas": 711,
   "rgrl_si": 892,
   "rgrl_pct": 53.6,
   "rgrl_vencidos_pend": 45,
@@ -22,10 +22,10 @@
   "zona_fria_vis": 65,
   "zona_fria_pct": 31.1,
   "sin_preventor": 688,
-  "prev_asignados": 977,
-  "has_ref": 1125,
-  "has_mail": 1125,
-  "has_tel": 797,
+  "prev_asignados": 976,
+  "has_ref": 1124,
+  "has_mail": 1124,
+  "has_tel": 796,
   "hist_labels": [
     "2026-07",
     "2026-08",
@@ -49,7 +49,7 @@
     "2027-04"
   ],
   "crono_values": [
-    174,
+    173,
     157,
     153,
     228
@@ -57,13 +57,13 @@
   "organismos": [
     {
       "organismo": "CONSEJO PROVINCIAL DE EDUCACION (CPE)",
-      "total": 682,
+      "total": 681,
       "visitados": 314,
-      "pendientes": 368,
-      "pct_avance": 46.0,
+      "pendientes": 367,
+      "pct_avance": 46.1,
       "vencidas": 13,
       "urgentes_nov": 20,
-      "rgrl_pct": 45.9,
+      "rgrl_pct": 46.0,
       "rar_pct": 11.9
     },
     {
@@ -408,10 +408,10 @@
     },
     {
       "preventor": "DAIANA RAVETTI",
-      "asignados": 30,
+      "asignados": 29,
       "visitados": 15,
-      "pendientes": 15,
-      "pct_completado": 50.0
+      "pendientes": 14,
+      "pct_completado": 51.7
     },
     {
       "preventor": "JESICA VALENZUELA",
@@ -445,10 +445,10 @@
     },
     {
       "departamento": "ZAPALA",
-      "total": 125,
+      "total": 124,
       "visitados": 53,
-      "pendientes": 72,
-      "pct_avance": 42.4
+      "pendientes": 71,
+      "pct_avance": 42.7
     },
     {
       "departamento": "LACAR",
@@ -619,22 +619,22 @@
         "depto": "#N/A"
       },
       {
-        "id": 1637,
+        "id": 1636,
         "nombre": "CENTRO DE SALUD ENF M ROCA",
         "depto": "#N/A"
       },
       {
-        "id": 1649,
+        "id": 1648,
         "nombre": "CPC - SAN LORENZO SUR",
         "depto": "#N/A"
       },
       {
-        "id": 1655,
+        "id": 1654,
         "nombre": "SECRETARÃA DE DESARROLLO COMUNITARIO DE AREAS RURALES E INCLUCIÃ“N",
         "depto": "#N/A"
       },
       {
-        "id": 1657,
+        "id": 1656,
         "nombre": "ESCUELA PRIMARIA NRO 164- EI EP EE",
         "depto": "#N/A"
       }
@@ -669,47 +669,47 @@
         "nombre": "Registro Civil 7ma sección oficina 2964"
       },
       {
-        "id": 1115,
+        "id": 1114,
         "nombre": "POLICIA - DESTACAMENTO MARI MENUCO"
       },
       {
-        "id": 1116,
+        "id": 1115,
         "nombre": "POLO INTEGRAL DE LAS MUJERES Y DIVERSIDADES"
       },
       {
-        "id": 1117,
+        "id": 1116,
         "nombre": "Casa integral de mujeres Ivana y Mayka Rosales Plottier"
       },
       {
-        "id": 1118,
+        "id": 1117,
         "nombre": "CPE-SEDE SUPERVISIÓN-SEDE AULAS SATELITES"
       },
       {
-        "id": 1119,
+        "id": 1118,
         "nombre": "REGISTRO CIVIL SECCION 1597"
       },
       {
-        "id": 1120,
+        "id": 1119,
         "nombre": "PUESTO SANITARIO LOS GUAÑACOS"
       },
       {
-        "id": 1121,
+        "id": 1120,
         "nombre": "DCF Los Bajitos"
       },
       {
-        "id": 1122,
+        "id": 1121,
         "nombre": "Dirección de Centros de Fortalecimiento Familiar"
       },
       {
-        "id": 1123,
+        "id": 1122,
         "nombre": "Centro Termal Neuquen"
       },
       {
-        "id": 1124,
+        "id": 1123,
         "nombre": "Consultorios Externos de Especialidades Médicas (Ex Huemul)"
       },
       {
-        "id": 1125,
+        "id": 1124,
         "nombre": "ESTACIÓN BIOLÓGICA"
       }
     ],
