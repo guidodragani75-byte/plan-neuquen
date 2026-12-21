@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-20 11:37:16",
+  "timestamp": "2026-12-21 14:12:11",
   "total_padron": 1848,
   "total_activos": 1664,
   "total_bajas": 184,
-  "visitados": 892,
+  "visitados": 915,
   "visitas_fallidas": 0,
-  "pendientes": 772,
-  "pct_avance": 53.6,
-  "vencidas_criticas": 42,
-  "urgentes_nov26": 19,
-  "futuras_programadas": 711,
-  "rgrl_si": 892,
-  "rgrl_pct": 53.6,
-  "rgrl_vencidos_pend": 45,
+  "pendientes": 749,
+  "pct_avance": 55.0,
+  "vencidas_criticas": 39,
+  "urgentes_nov26": 17,
+  "futuras_programadas": 693,
+  "rgrl_si": 915,
+  "rgrl_pct": 55.0,
+  "rgrl_vencidos_pend": 40,
   "rar_si": 557,
   "rar_pct": 33.5,
   "total_expuestos": 15472,
@@ -21,8 +21,8 @@
   "zona_fria_total": 209,
   "zona_fria_vis": 65,
   "zona_fria_pct": 31.1,
-  "sin_preventor": 688,
-  "prev_asignados": 976,
+  "sin_preventor": 687,
+  "prev_asignados": 977,
   "has_ref": 1124,
   "has_mail": 1124,
   "has_tel": 796,
@@ -38,9 +38,9 @@
     81,
     230,
     262,
-    170,
+    171,
     145,
-    4
+    26
   ],
   "crono_labels": [
     "2027-01",
@@ -49,7 +49,7 @@
     "2027-04"
   ],
   "crono_values": [
-    173,
+    155,
     157,
     153,
     228
@@ -58,12 +58,12 @@
     {
       "organismo": "CONSEJO PROVINCIAL DE EDUCACION (CPE)",
       "total": 681,
-      "visitados": 315,
-      "pendientes": 366,
-      "pct_avance": 46.3,
-      "vencidas": 13,
-      "urgentes_nov": 19,
-      "rgrl_pct": 46.0,
+      "visitados": 337,
+      "pendientes": 344,
+      "pct_avance": 49.5,
+      "vencidas": 10,
+      "urgentes_nov": 17,
+      "rgrl_pct": 49.2,
       "rar_pct": 11.9
     },
     {
@@ -179,12 +179,12 @@
     {
       "organismo": "MINISTERIO DE ECONOMIA PRODUCCION E INDUSTRIA",
       "total": 23,
-      "visitados": 0,
-      "pendientes": 23,
-      "pct_avance": 0.0,
+      "visitados": 1,
+      "pendientes": 22,
+      "pct_avance": 4.3,
       "vencidas": 0,
       "urgentes_nov": 0,
-      "rgrl_pct": 0.0,
+      "rgrl_pct": 4.3,
       "rar_pct": 0.0
     },
     {
@@ -401,23 +401,23 @@
     },
     {
       "preventor": "OSCAR ACEVEDO",
-      "asignados": 34,
-      "visitados": 17,
-      "pendientes": 17,
-      "pct_completado": 50.0
+      "asignados": 36,
+      "visitados": 30,
+      "pendientes": 6,
+      "pct_completado": 83.3
     },
     {
       "preventor": "DAIANA RAVETTI",
       "asignados": 30,
-      "visitados": 16,
-      "pendientes": 14,
-      "pct_completado": 53.3
+      "visitados": 26,
+      "pendientes": 4,
+      "pct_completado": 86.7
     },
     {
       "preventor": "JESICA VALENZUELA",
-      "asignados": 28,
+      "asignados": 27,
       "visitados": 0,
-      "pendientes": 28,
+      "pendientes": 27,
       "pct_completado": 0.0
     },
     {
@@ -439,16 +439,16 @@
     {
       "departamento": "CONFLUENCIA",
       "total": 845,
-      "visitados": 628,
-      "pendientes": 217,
-      "pct_avance": 74.3
+      "visitados": 637,
+      "pendientes": 208,
+      "pct_avance": 75.4
     },
     {
       "departamento": "ZAPALA",
       "total": 124,
-      "visitados": 53,
-      "pendientes": 71,
-      "pct_avance": 42.7
+      "visitados": 67,
+      "pendientes": 57,
+      "pct_avance": 54.0
     },
     {
       "departamento": "LACAR",
