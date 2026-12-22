@@ -1,28 +1,28 @@
 {
-  "timestamp": "2026-12-21 14:12:11",
+  "timestamp": "2026-12-22 13:28:09",
   "total_padron": 1848,
   "total_activos": 1664,
   "total_bajas": 184,
-  "visitados": 915,
+  "visitados": 925,
   "visitas_fallidas": 0,
-  "pendientes": 749,
-  "pct_avance": 55.0,
-  "vencidas_criticas": 39,
-  "urgentes_nov26": 17,
-  "futuras_programadas": 693,
-  "rgrl_si": 915,
-  "rgrl_pct": 55.0,
-  "rgrl_vencidos_pend": 40,
+  "pendientes": 739,
+  "pct_avance": 55.6,
+  "vencidas_criticas": 36,
+  "urgentes_nov26": 16,
+  "futuras_programadas": 687,
+  "rgrl_si": 927,
+  "rgrl_pct": 55.7,
+  "rgrl_vencidos_pend": 35,
   "rar_si": 557,
   "rar_pct": 33.5,
   "total_expuestos": 15472,
   "svcc_si": 50,
   "svcc_pct": 3.0,
   "zona_fria_total": 209,
-  "zona_fria_vis": 65,
-  "zona_fria_pct": 31.1,
-  "sin_preventor": 687,
-  "prev_asignados": 977,
+  "zona_fria_vis": 66,
+  "zona_fria_pct": 31.6,
+  "sin_preventor": 677,
+  "prev_asignados": 987,
   "has_ref": 1124,
   "has_mail": 1124,
   "has_tel": 796,
@@ -38,9 +38,9 @@
     81,
     230,
     262,
-    171,
+    170,
     145,
-    26
+    37
   ],
   "crono_labels": [
     "2027-01",
@@ -49,7 +49,7 @@
     "2027-04"
   ],
   "crono_values": [
-    155,
+    149,
     157,
     153,
     228
@@ -58,12 +58,12 @@
     {
       "organismo": "CONSEJO PROVINCIAL DE EDUCACION (CPE)",
       "total": 681,
-      "visitados": 337,
-      "pendientes": 344,
-      "pct_avance": 49.5,
-      "vencidas": 10,
-      "urgentes_nov": 17,
-      "rgrl_pct": 49.2,
+      "visitados": 346,
+      "pendientes": 335,
+      "pct_avance": 50.8,
+      "vencidas": 8,
+      "urgentes_nov": 16,
+      "rgrl_pct": 50.8,
       "rar_pct": 11.9
     },
     {
@@ -102,12 +102,12 @@
     {
       "organismo": "PRESIDENCIA EPAS",
       "total": 108,
-      "visitados": 71,
-      "pendientes": 37,
-      "pct_avance": 65.7,
-      "vencidas": 2,
+      "visitados": 72,
+      "pendientes": 36,
+      "pct_avance": 66.7,
+      "vencidas": 1,
       "urgentes_nov": 0,
-      "rgrl_pct": 65.7,
+      "rgrl_pct": 66.7,
       "rar_pct": 67.6
     },
     {
@@ -352,8 +352,8 @@
     },
     {
       "preventor": "LUCRECIA CONTRERAS",
-      "asignados": 168,
-      "visitados": 167,
+      "asignados": 170,
+      "visitados": 169,
       "pendientes": 1,
       "pct_completado": 99.4
     },
@@ -373,8 +373,8 @@
     },
     {
       "preventor": "ALEJANDRO RODRIGUEZ",
-      "asignados": 77,
-      "visitados": 77,
+      "asignados": 78,
+      "visitados": 78,
       "pendientes": 0,
       "pct_completado": 100.0
     },
@@ -401,30 +401,30 @@
     },
     {
       "preventor": "OSCAR ACEVEDO",
-      "asignados": 36,
-      "visitados": 30,
-      "pendientes": 6,
-      "pct_completado": 83.3
+      "asignados": 35,
+      "visitados": 31,
+      "pendientes": 4,
+      "pct_completado": 88.6
     },
     {
       "preventor": "DAIANA RAVETTI",
       "asignados": 30,
-      "visitados": 26,
-      "pendientes": 4,
-      "pct_completado": 86.7
+      "visitados": 27,
+      "pendientes": 3,
+      "pct_completado": 90.0
     },
     {
       "preventor": "JESICA VALENZUELA",
       "asignados": 27,
-      "visitados": 0,
-      "pendientes": 27,
-      "pct_completado": 0.0
+      "visitados": 5,
+      "pendientes": 22,
+      "pct_completado": 18.5
     },
     {
       "preventor": "TAMARA CHIDIAK",
-      "asignados": 26,
+      "asignados": 25,
       "visitados": 0,
-      "pendientes": 26,
+      "pendientes": 25,
       "pct_completado": 0.0
     },
     {
@@ -433,22 +433,29 @@
       "visitados": 11,
       "pendientes": 0,
       "pct_completado": 100.0
+    },
+    {
+      "preventor": "MARIA EUGENIA",
+      "asignados": 9,
+      "visitados": 0,
+      "pendientes": 9,
+      "pct_completado": 0.0
     }
   ],
   "departamentos": [
     {
       "departamento": "CONFLUENCIA",
       "total": 845,
-      "visitados": 637,
-      "pendientes": 208,
-      "pct_avance": 75.4
+      "visitados": 640,
+      "pendientes": 205,
+      "pct_avance": 75.7
     },
     {
       "departamento": "ZAPALA",
       "total": 124,
-      "visitados": 67,
-      "pendientes": 57,
-      "pct_avance": 54.0
+      "visitados": 73,
+      "pendientes": 51,
+      "pct_avance": 58.9
     },
     {
       "departamento": "LACAR",
@@ -502,9 +509,9 @@
     {
       "departamento": "LOS LAGOS",
       "total": 45,
-      "visitados": 19,
-      "pendientes": 26,
-      "pct_avance": 42.2
+      "visitados": 20,
+      "pendientes": 25,
+      "pct_avance": 44.4
     },
     {
       "departamento": "LONCOPUE",

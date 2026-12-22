@@ -240,7 +240,7 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "108",
     "comentarios": "05/07/2026",
     "estado_visita": "efectuada",
@@ -4876,7 +4876,7 @@
     "ref_nombre": "Leticia Busemi\n Del Arciprete Eric\n Maria Cassinelli",
     "ref_mail": "lbusemi@neuquen.gov.ar\n edasafety.ar@gmail.com\n mcassinelli@neuquen.gov.ar",
     "ref_tel": "",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "236",
     "comentarios": "05/07/2026",
     "estado_visita": "efectuada",
@@ -6178,7 +6178,7 @@
     "id_empresa": "273",
     "comentarios": "13/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 12/08/2026 (131d)",
+    "estado_visita_label": "Vencida: 12/08/2026 (132d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_si",
@@ -6895,7 +6895,7 @@
     "ref_nombre": "Javier Villano\nJavier Casquero",
     "ref_mail": "javillano@neuquen.gov.ar\nmcasquero@neuquen.gov.ar",
     "ref_tel": "",
-    "nro_srt": "",
+    "nro_srt": "17/12/2026",
     "id_empresa": "293",
     "comentarios": "13/07/2026",
     "estado_visita": "efectuada",
@@ -9707,7 +9707,7 @@
     "id_empresa": "373",
     "comentarios": "13/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 12/08/2026 (131d)",
+    "estado_visita_label": "Vencida: 12/08/2026 (132d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_si",
@@ -10211,7 +10211,7 @@
     "id_empresa": "387",
     "comentarios": "13/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 12/08/2026 (131d)",
+    "estado_visita_label": "Vencida: 12/08/2026 (132d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_si",
@@ -11754,7 +11754,7 @@
     "ref_nombre": "Enrique Uribe\n Pilquiñan Micaela\n Dobrovolsky Natalia",
     "ref_mail": "euribe@neuquen.gov.ar\n mapilquinan@neuquen.gov.ar\n ndobrovolsky@neuquen.gov.ar",
     "ref_tel": "",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "435",
     "comentarios": "13/07/2026",
     "estado_visita": "efectuada",
@@ -11790,7 +11790,7 @@
     "ref_nombre": "Enrique Uribe\n Pilquiñan Micaela\n Dobrovolsky Natalia",
     "ref_mail": "euribe@neuquen.gov.ar\n mapilquinan@neuquen.gov.ar\n ndobrovolsky@neuquen.gov.ar",
     "ref_tel": "",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "436",
     "comentarios": "13/07/2026",
     "estado_visita": "efectuada",
@@ -14138,7 +14138,7 @@
     "id_empresa": "501",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (114d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (115d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -14462,7 +14462,7 @@
     "id_empresa": "510",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (114d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (115d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -16376,7 +16376,7 @@
     "id_empresa": "563",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (114d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (115d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -16735,7 +16735,7 @@
     "id_empresa": "574",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (114d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (115d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -17275,7 +17275,7 @@
     "id_empresa": "589",
     "comentarios": "30/07/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 29/08/2026 (114d)",
+    "estado_visita_label": "Vencida: 29/08/2026 (115d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -18262,7 +18262,7 @@
     "id_empresa": "617",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -18297,7 +18297,7 @@
     "id_empresa": "618",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -18367,7 +18367,7 @@
     "id_empresa": "620",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -18796,7 +18796,7 @@
     "id_empresa": "632",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -19467,7 +19467,7 @@
     "id_empresa": "650",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -19809,7 +19809,7 @@
     "id_empresa": "659",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20515,7 +20515,7 @@
     "estado": "Activo",
     "cod_ant": "1594",
     "domicilio": "AV NAHUEL HUAPI 746 VILLA LA ANGOSTURA Neuquen",
-    "rgrl": "NO",
+    "rgrl": "SI",
     "f_rgrl_carga": "11/12/2026",
     "f_rgrl_lim": "",
     "rgrl_vencido": false,
@@ -20524,22 +20524,23 @@
     "depto": "LOS LAGOS",
     "zona_fria": true,
     "f_vis_lim": "27/09/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "11/12/2026",
+    "preventor": "ALEJANDRO RODRIGUEZ",
     "ref_nombre": "Javier Villano\n Vanina Chiachiarini\n Javier Casquero",
     "ref_mail": "javillano@neuquen.gov.ar, achiachiarini@neuquen.gov.ar, mcasquero@neuquen.gov.ar",
     "ref_tel": "2995786428",
     "nro_srt": "",
     "id_empresa": "678",
     "comentarios": "28/08/2026",
-    "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 11/12/2026",
     "kpi_tags": [
-      "vencidas",
+      "visitados",
+      "rgrl_si",
       "rar_si",
       "zona_fria",
-      "zona_fria_pend",
-      "sin_preventor"
+      "zona_fria_vis",
+      "prev_asignados"
     ]
   },
   {
@@ -20608,7 +20609,7 @@
     "id_empresa": "680",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20645,7 +20646,7 @@
     "id_empresa": "681",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20682,7 +20683,7 @@
     "id_empresa": "682",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20719,7 +20720,7 @@
     "id_empresa": "683",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20756,7 +20757,7 @@
     "id_empresa": "684",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20793,7 +20794,7 @@
     "id_empresa": "685",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20830,7 +20831,7 @@
     "id_empresa": "686",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20867,7 +20868,7 @@
     "id_empresa": "687",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -20904,7 +20905,7 @@
     "id_empresa": "688",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -22400,7 +22401,7 @@
     "id_empresa": "730",
     "comentarios": "28/08/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 27/09/2026 (85d)",
+    "estado_visita_label": "Vencida: 27/09/2026 (86d)",
     "kpi_tags": [
       "vencidas",
       "sin_preventor"
@@ -22997,7 +22998,7 @@
     "id_empresa": "747",
     "comentarios": "03/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 03/10/2026 (79d)",
+    "estado_visita_label": "Vencida: 03/10/2026 (80d)",
     "kpi_tags": [
       "vencidas",
       "rar_si",
@@ -23065,7 +23066,7 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
-    "nro_srt": "",
+    "nro_srt": "15/12/2026",
     "id_empresa": "749",
     "comentarios": "30/09/2026",
     "estado_visita": "efectuada",
@@ -23086,10 +23087,10 @@
     "estado": "Activo",
     "cod_ant": "120",
     "domicilio": "PERNISEK 1 CUTRAL CO Neuquen",
-    "rgrl": "NO",
+    "rgrl": "SI",
     "f_rgrl_carga": "15/12/2026",
     "f_rgrl_lim": "31/10/2026",
-    "rgrl_vencido": true,
+    "rgrl_vencido": false,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -23100,14 +23101,14 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
-    "nro_srt": "",
+    "nro_srt": "15/12/2026",
     "id_empresa": "750",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (22d)",
     "kpi_tags": [
       "vencidas",
-      "rgrl_vencidos",
+      "rgrl_si",
       "prev_asignados"
     ]
   },
@@ -23226,10 +23227,10 @@
     "estado": "Activo",
     "cod_ant": "132",
     "domicilio": "DI PAOLO 539 CUTRAL CO Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "21/12/2026",
     "f_rgrl_lim": "31/10/2026",
-    "rgrl_vencido": true,
+    "rgrl_vencido": false,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
@@ -23240,14 +23241,14 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "754",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (22d)",
     "kpi_tags": [
       "vencidas",
-      "rgrl_vencidos",
+      "rgrl_si",
       "prev_asignados"
     ]
   },
@@ -23576,29 +23577,29 @@
     "estado": "Activo",
     "cod_ant": "194",
     "domicilio": "AV SAN MARTIN 0 PLOTTIER Neuquen",
-    "rgrl": "NO",
+    "rgrl": "SI",
     "f_rgrl_carga": "16/12/2026",
     "f_rgrl_lim": "31/10/2026",
-    "rgrl_vencido": true,
+    "rgrl_vencido": false,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "30/11/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "16/12/2026",
+    "preventor": "LUCRECIA CONTRERAS",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "764",
     "comentarios": "30/09/2026",
-    "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 16/12/2026",
     "kpi_tags": [
-      "vencidas",
-      "rgrl_vencidos",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -23681,29 +23682,29 @@
     "estado": "Activo",
     "cod_ant": "206",
     "domicilio": "CONRADO WINTER 201 PLOTTIER Neuquen",
-    "rgrl": "NO",
+    "rgrl": "SI",
     "f_rgrl_carga": "16/12/2026",
     "f_rgrl_lim": "31/10/2026",
-    "rgrl_vencido": true,
+    "rgrl_vencido": false,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "30/11/2026",
-    "f_vis": "",
-    "preventor": "",
+    "f_vis": "16/12/2026",
+    "preventor": "LUCRECIA CONTRERAS",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
     "nro_srt": "",
     "id_empresa": "767",
     "comentarios": "30/09/2026",
-    "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 16/12/2026",
     "kpi_tags": [
-      "vencidas",
-      "rgrl_vencidos",
-      "sin_preventor"
+      "visitados",
+      "rgrl_si",
+      "prev_asignados"
     ]
   },
   {
@@ -25939,7 +25940,7 @@
     "id_empresa": "832",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (22d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26000,7 +26001,7 @@
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "30/11/2026",
-    "f_vis": "15/10/2026",
+    "f_vis": "15/12/2026",
     "preventor": "OSCAR ACEVEDO",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
@@ -26009,7 +26010,7 @@
     "id_empresa": "834",
     "comentarios": "30/09/2026",
     "estado_visita": "efectuada",
-    "estado_visita_label": "Efectuada: 15/10/2026",
+    "estado_visita_label": "Efectuada: 15/12/2026",
     "kpi_tags": [
       "visitados",
       "rgrl_si",
@@ -26044,7 +26045,7 @@
     "id_empresa": "835",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (22d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26149,7 +26150,7 @@
     "id_empresa": "838",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (22d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26289,7 +26290,7 @@
     "id_empresa": "842",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (22d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26569,7 +26570,7 @@
     "id_empresa": "850",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (22d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26604,7 +26605,7 @@
     "id_empresa": "851",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (22d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -26639,7 +26640,7 @@
     "id_empresa": "852",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (22d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -27339,7 +27340,7 @@
     "id_empresa": "872",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (22d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -27969,7 +27970,7 @@
     "id_empresa": "890",
     "comentarios": "30/09/2026",
     "estado_visita": "vencida",
-    "estado_visita_label": "Vencida: 30/11/2026 (21d)",
+    "estado_visita_label": "Vencida: 30/11/2026 (22d)",
     "kpi_tags": [
       "vencidas",
       "rgrl_vencidos",
@@ -28735,7 +28736,7 @@
     "ref_nombre": "enrique Uribe",
     "ref_mail": "euribe@neuquen.gov.ar",
     "ref_tel": "2994382459",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "913",
     "comentarios": "30/09/2026",
     "estado_visita": "efectuada",
@@ -29540,7 +29541,7 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "936",
     "comentarios": "30/10/2026",
     "estado_visita": "efectuada",
@@ -29855,7 +29856,7 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "945",
     "comentarios": "30/10/2026",
     "estado_visita": "efectuada",
@@ -30625,7 +30626,7 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "967",
     "comentarios": "30/10/2026",
     "estado_visita": "efectuada",
@@ -30716,16 +30717,16 @@
     "estado": "Activo",
     "cod_ant": "327",
     "domicilio": "LOS ÑIRES 220 CUTRAL CO Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "21/12/2026",
     "f_rgrl_lim": "30/11/2026",
-    "rgrl_vencido": true,
+    "rgrl_vencido": false,
     "rar": "NO",
     "svcc": "NO",
     "depto": "CONFLUENCIA",
     "zona_fria": false,
     "f_vis_lim": "31/12/2026",
-    "f_vis": "",
+    "f_vis": "21/12/2026",
     "preventor": "DAIANA RAVETTI",
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
@@ -30733,11 +30734,11 @@
     "nro_srt": "",
     "id_empresa": "970",
     "comentarios": "30/10/2026",
-    "estado_visita": "urgente_nov",
-    "estado_visita_label": "Vence Nov/26: 31/12/2026",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 21/12/2026",
     "kpi_tags": [
-      "urgentes_nov",
-      "rgrl_vencidos",
+      "visitados",
+      "rgrl_si",
       "prev_asignados"
     ]
   },
@@ -30975,7 +30976,7 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "977",
     "comentarios": "30/10/2026",
     "estado_visita": "efectuada",
@@ -31255,7 +31256,7 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "985",
     "comentarios": "30/10/2026",
     "estado_visita": "efectuada",
@@ -31780,7 +31781,7 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "1001",
     "comentarios": "30/10/2026",
     "estado_visita": "efectuada",
@@ -32165,7 +32166,7 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "1014",
     "comentarios": "30/10/2026",
     "estado_visita": "efectuada",
@@ -33425,7 +33426,7 @@
     "ref_nombre": "Pacheco Lorena\n Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
-    "nro_srt": "",
+    "nro_srt": "21/12/2026",
     "id_empresa": "1053",
     "comentarios": "30/10/2026",
     "estado_visita": "efectuada",
@@ -34701,7 +34702,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "MARIA EUGENIA",
     "ref_nombre": "Enrique Uribe\n  Pilquiñan Micaela\n  Dobrovolsky Natalia",
     "ref_mail": "euribe@neuquen.gov.ar\n  mapilquinan@neuquen.gov.ar\n  ndobrovolsky@neuquen.gov.ar",
     "ref_tel": "2994382459",
@@ -34712,7 +34713,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -34906,7 +34907,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "MARIA EUGENIA",
     "ref_nombre": "Enrique Uribe\n  Pilquiñan Micaela\n  Dobrovolsky Natalia",
     "ref_mail": "euribe@neuquen.gov.ar\n  mapilquinan@neuquen.gov.ar\n  ndobrovolsky@neuquen.gov.ar",
     "ref_tel": "2994382459",
@@ -34917,7 +34918,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -35212,7 +35213,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "MARIA EUGENIA",
     "ref_nombre": "Enrique Uribe\n  Pilquiñan Micaela\n  Dobrovolsky Natalia",
     "ref_mail": "euribe@neuquen.gov.ar\n  mapilquinan@neuquen.gov.ar\n  ndobrovolsky@neuquen.gov.ar",
     "ref_tel": "2994382459",
@@ -35223,7 +35224,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -35791,7 +35792,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "OSCAR ACEVEDO",
+    "preventor": "MARIA EUGENIA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
     "ref_tel": "2996084255",
@@ -36199,7 +36200,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "MARIA EUGENIA",
     "ref_nombre": "Enrique Uribe\n  Pilquiñan Micaela\n  Dobrovolsky Natalia",
     "ref_mail": "euribe@neuquen.gov.ar\n  mapilquinan@neuquen.gov.ar\n  ndobrovolsky@neuquen.gov.ar",
     "ref_tel": "2994382459",
@@ -36210,7 +36211,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -36233,7 +36234,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "MARIA EUGENIA",
     "ref_nombre": "Enrique Uribe\n  Pilquiñan Micaela\n  Dobrovolsky Natalia",
     "ref_mail": "euribe@neuquen.gov.ar\n  mapilquinan@neuquen.gov.ar\n  ndobrovolsky@neuquen.gov.ar",
     "ref_tel": "2994382459",
@@ -36244,7 +36245,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -37348,8 +37349,8 @@
     "estado": "Activo",
     "cod_ant": "123",
     "domicilio": "DOMINGO F SARMIENTO 260 ZAPALA Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "17/12/2026",
     "f_rgrl_lim": "31/12/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -37357,7 +37358,7 @@
     "depto": "ZAPALA",
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
-    "f_vis": "",
+    "f_vis": "17/12/2026",
     "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
@@ -37365,10 +37366,11 @@
     "nro_srt": "",
     "id_empresa": "1170",
     "comentarios": "01/12/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/01/2027",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 17/12/2026",
     "kpi_tags": [
-      "futuras",
+      "visitados",
+      "rgrl_si",
       "prev_asignados"
     ]
   },
@@ -37725,8 +37727,8 @@
     "estado": "Activo",
     "cod_ant": "224",
     "domicilio": "LONCO LUAN 1 ZAPALA Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "21/12/2026",
     "f_rgrl_lim": "31/12/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -37734,7 +37736,7 @@
     "depto": "ZAPALA",
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
-    "f_vis": "",
+    "f_vis": "21/12/2026",
     "preventor": "OSCAR ACEVEDO",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
@@ -37742,10 +37744,11 @@
     "nro_srt": "",
     "id_empresa": "1181",
     "comentarios": "01/12/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/01/2027",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 21/12/2026",
     "kpi_tags": [
-      "futuras",
+      "visitados",
+      "rgrl_si",
       "prev_asignados"
     ]
   },
@@ -37933,8 +37936,8 @@
     "estado": "Activo",
     "cod_ant": "343",
     "domicilio": "DIP ALBERTO FERNANDEZ 1248 ZAPALA Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "17/12/2026",
     "f_rgrl_lim": "31/12/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -37942,7 +37945,7 @@
     "depto": "ZAPALA",
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
-    "f_vis": "",
+    "f_vis": "17/12/2026",
     "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
@@ -37950,10 +37953,11 @@
     "nro_srt": "",
     "id_empresa": "1187",
     "comentarios": "01/12/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/01/2027",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 17/12/2026",
     "kpi_tags": [
-      "futuras",
+      "visitados",
+      "rgrl_si",
       "prev_asignados"
     ]
   },
@@ -38547,8 +38551,8 @@
     "estado": "Activo",
     "cod_ant": "942",
     "domicilio": "AV SAN JUAN 50 ZAPALA Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "16/12/2026",
     "f_rgrl_lim": "31/12/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -38556,7 +38560,7 @@
     "depto": "ZAPALA",
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
-    "f_vis": "",
+    "f_vis": "16/12/2026",
     "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
@@ -38564,10 +38568,11 @@
     "nro_srt": "",
     "id_empresa": "1205",
     "comentarios": "01/12/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/01/2027",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 16/12/2026",
     "kpi_tags": [
-      "futuras",
+      "visitados",
+      "rgrl_si",
       "prev_asignados"
     ]
   },
@@ -38683,8 +38688,8 @@
     "estado": "Activo",
     "cod_ant": "1162",
     "domicilio": "36811 ZAPALA Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "17/12/2026",
     "f_rgrl_lim": "31/12/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -38692,7 +38697,7 @@
     "depto": "ZAPALA",
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
-    "f_vis": "",
+    "f_vis": "17/12/2026",
     "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
@@ -38700,10 +38705,11 @@
     "nro_srt": "",
     "id_empresa": "1209",
     "comentarios": "01/12/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/01/2027",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 17/12/2026",
     "kpi_tags": [
-      "futuras",
+      "visitados",
+      "rgrl_si",
       "prev_asignados"
     ]
   },
@@ -39058,8 +39064,8 @@
     "estado": "Activo",
     "cod_ant": "1605",
     "domicilio": "LONCOPUE 550 ZAPALA Neuquen",
-    "rgrl": "NO",
-    "f_rgrl_carga": "",
+    "rgrl": "SI",
+    "f_rgrl_carga": "21/12/2026",
     "f_rgrl_lim": "31/12/2026",
     "rgrl_vencido": false,
     "rar": "NO",
@@ -39067,7 +39073,7 @@
     "depto": "ZAPALA",
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
-    "f_vis": "",
+    "f_vis": "21/12/2026",
     "preventor": "JESICA VALENZUELA",
     "ref_nombre": "Pacheco Lorena\n  Valeria Montenegro",
     "ref_mail": "lapacheco@neuquen.gov.ar\n  vmontenegro@neuquen.gov.ar",
@@ -39075,10 +39081,11 @@
     "nro_srt": "",
     "id_empresa": "1221",
     "comentarios": "01/12/2026",
-    "estado_visita": "programada",
-    "estado_visita_label": "Prog: 31/01/2027",
+    "estado_visita": "efectuada",
+    "estado_visita_label": "Efectuada: 21/12/2026",
     "kpi_tags": [
-      "futuras",
+      "visitados",
+      "rgrl_si",
       "prev_asignados"
     ]
   },
@@ -39307,7 +39314,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "TAMARA CHIDIAK",
+    "preventor": "MARIA EUGENIA",
     "ref_nombre": "Ardolino Damián",
     "ref_mail": "adardolino@polneuquen.gob.ar\n  higieneyseguridad@neuquen.gov.ar",
     "ref_tel": "2996300921",
@@ -39647,7 +39654,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "MARIA EUGENIA",
     "ref_nombre": "Enrique Uribe\n  Pilquiñan Micaela\n  Dobrovolsky Natalia",
     "ref_mail": "euribe@neuquen.gov.ar\n  mapilquinan@neuquen.gov.ar\n  ndobrovolsky@neuquen.gov.ar",
     "ref_tel": "2994382459",
@@ -39658,7 +39665,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
@@ -39715,7 +39722,7 @@
     "zona_fria": false,
     "f_vis_lim": "31/01/2027",
     "f_vis": "",
-    "preventor": "",
+    "preventor": "MARIA EUGENIA",
     "ref_nombre": "Enrique Uribe\n  Pilquiñan Micaela\n  Dobrovolsky Natalia",
     "ref_mail": "euribe@neuquen.gov.ar\n  mapilquinan@neuquen.gov.ar\n  ndobrovolsky@neuquen.gov.ar",
     "ref_tel": "2994382459",
@@ -39726,7 +39733,7 @@
     "estado_visita_label": "Prog: 31/01/2027",
     "kpi_tags": [
       "futuras",
-      "sin_preventor"
+      "prev_asignados"
     ]
   },
   {
