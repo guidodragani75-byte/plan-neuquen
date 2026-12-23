@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-22 13:28:09",
+  "timestamp": "2026-12-23 13:04:49",
   "total_padron": 1848,
   "total_activos": 1664,
   "total_bajas": 184,
-  "visitados": 925,
+  "visitados": 924,
   "visitas_fallidas": 0,
-  "pendientes": 739,
-  "pct_avance": 55.6,
+  "pendientes": 740,
+  "pct_avance": 55.5,
   "vencidas_criticas": 36,
   "urgentes_nov26": 16,
-  "futuras_programadas": 687,
-  "rgrl_si": 927,
-  "rgrl_pct": 55.7,
-  "rgrl_vencidos_pend": 35,
+  "futuras_programadas": 688,
+  "rgrl_si": 928,
+  "rgrl_pct": 55.8,
+  "rgrl_vencidos_pend": 34,
   "rar_si": 557,
   "rar_pct": 33.5,
   "total_expuestos": 15472,
@@ -21,8 +21,8 @@
   "zona_fria_total": 209,
   "zona_fria_vis": 66,
   "zona_fria_pct": 31.6,
-  "sin_preventor": 677,
-  "prev_asignados": 987,
+  "sin_preventor": 666,
+  "prev_asignados": 998,
   "has_ref": 1124,
   "has_mail": 1124,
   "has_tel": 796,
@@ -40,7 +40,7 @@
     262,
     170,
     145,
-    37
+    36
   ],
   "crono_labels": [
     "2027-01",
@@ -49,7 +49,7 @@
     "2027-04"
   ],
   "crono_values": [
-    149,
+    150,
     157,
     153,
     228
@@ -63,7 +63,7 @@
       "pct_avance": 50.8,
       "vencidas": 8,
       "urgentes_nov": 16,
-      "rgrl_pct": 50.8,
+      "rgrl_pct": 51.1,
       "rar_pct": 11.9
     },
     {
@@ -90,14 +90,14 @@
     },
     {
       "organismo": "MINISTERIO DE TRABAJO Y DESARROLLO HUMANO",
-      "total": 123,
-      "visitados": 56,
+      "total": 121,
+      "visitados": 54,
       "pendientes": 67,
-      "pct_avance": 45.5,
+      "pct_avance": 44.6,
       "vencidas": 3,
       "urgentes_nov": 0,
-      "rgrl_pct": 47.2,
-      "rar_pct": 44.7
+      "rgrl_pct": 46.3,
+      "rar_pct": 43.8
     },
     {
       "organismo": "PRESIDENCIA EPAS",
@@ -112,14 +112,14 @@
     },
     {
       "organismo": "MINISTERIO DE GOBIERNO, MUJERES Y DERECHOS HUMANOS",
-      "total": 79,
-      "visitados": 64,
+      "total": 81,
+      "visitados": 66,
       "pendientes": 15,
-      "pct_avance": 81.0,
+      "pct_avance": 81.5,
       "vencidas": 0,
       "urgentes_nov": 0,
-      "rgrl_pct": 79.7,
-      "rar_pct": 77.2
+      "rgrl_pct": 80.2,
+      "rar_pct": 77.8
     },
     {
       "organismo": "MINISTERIO DE SEGURIDAD",
@@ -179,12 +179,12 @@
     {
       "organismo": "MINISTERIO DE ECONOMIA PRODUCCION E INDUSTRIA",
       "total": 23,
-      "visitados": 1,
-      "pendientes": 22,
-      "pct_avance": 4.3,
+      "visitados": 0,
+      "pendientes": 23,
+      "pct_avance": 0.0,
       "vencidas": 0,
       "urgentes_nov": 0,
-      "rgrl_pct": 4.3,
+      "rgrl_pct": 0.0,
       "rar_pct": 0.0
     },
     {
@@ -401,10 +401,10 @@
     },
     {
       "preventor": "OSCAR ACEVEDO",
-      "asignados": 35,
-      "visitados": 31,
+      "asignados": 34,
+      "visitados": 30,
       "pendientes": 4,
-      "pct_completado": 88.6
+      "pct_completado": 88.2
     },
     {
       "preventor": "DAIANA RAVETTI",
@@ -428,6 +428,13 @@
       "pct_completado": 0.0
     },
     {
+      "preventor": "GRL",
+      "asignados": 12,
+      "visitados": 0,
+      "pendientes": 12,
+      "pct_completado": 0.0
+    },
+    {
       "preventor": "LAUTARO FUENTEALBA",
       "asignados": 11,
       "visitados": 11,
@@ -446,9 +453,9 @@
     {
       "departamento": "CONFLUENCIA",
       "total": 845,
-      "visitados": 640,
-      "pendientes": 205,
-      "pct_avance": 75.7
+      "visitados": 639,
+      "pendientes": 206,
+      "pct_avance": 75.6
     },
     {
       "departamento": "ZAPALA",
