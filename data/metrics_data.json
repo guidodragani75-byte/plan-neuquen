@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-27 12:39:23",
+  "timestamp": "2026-12-28 15:32:50",
   "total_padron": 1848,
   "total_activos": 1664,
   "total_bajas": 184,
-  "visitados": 925,
+  "visitados": 926,
   "visitas_fallidas": 0,
-  "pendientes": 739,
+  "pendientes": 738,
   "pct_avance": 55.6,
   "vencidas_criticas": 36,
-  "urgentes_nov26": 16,
+  "urgentes_nov26": 15,
   "futuras_programadas": 687,
   "rgrl_si": 929,
   "rgrl_pct": 55.8,
@@ -40,7 +40,7 @@
     262,
     170,
     145,
-    37
+    38
   ],
   "crono_labels": [
     "2027-01",
@@ -58,11 +58,11 @@
     {
       "organismo": "CONSEJO PROVINCIAL DE EDUCACION (CPE)",
       "total": 681,
-      "visitados": 347,
-      "pendientes": 334,
-      "pct_avance": 51.0,
+      "visitados": 348,
+      "pendientes": 333,
+      "pct_avance": 51.1,
       "vencidas": 8,
-      "urgentes_nov": 16,
+      "urgentes_nov": 15,
       "rgrl_pct": 51.2,
       "rar_pct": 11.9
     },
@@ -409,9 +409,9 @@
     {
       "preventor": "DAIANA RAVETTI",
       "asignados": 30,
-      "visitados": 28,
-      "pendientes": 2,
-      "pct_completado": 93.3
+      "visitados": 29,
+      "pendientes": 1,
+      "pct_completado": 96.7
     },
     {
       "preventor": "JESICA VALENZUELA",
@@ -453,9 +453,9 @@
     {
       "departamento": "CONFLUENCIA",
       "total": 845,
-      "visitados": 639,
-      "pendientes": 206,
-      "pct_avance": 75.6
+      "visitados": 640,
+      "pendientes": 205,
+      "pct_avance": 75.7
     },
     {
       "departamento": "ZAPALA",
