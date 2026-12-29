@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-28 15:32:50",
+  "timestamp": "2026-12-29 14:31:33",
   "total_padron": 1848,
   "total_activos": 1664,
   "total_bajas": 184,
-  "visitados": 926,
+  "visitados": 927,
   "visitas_fallidas": 0,
-  "pendientes": 738,
-  "pct_avance": 55.6,
-  "vencidas_criticas": 36,
+  "pendientes": 737,
+  "pct_avance": 55.7,
+  "vencidas_criticas": 35,
   "urgentes_nov26": 15,
   "futuras_programadas": 687,
   "rgrl_si": 929,
   "rgrl_pct": 55.8,
-  "rgrl_vencidos_pend": 34,
+  "rgrl_vencidos_pend": 41,
   "rar_si": 557,
   "rar_pct": 33.5,
   "total_expuestos": 15472,
@@ -21,8 +21,8 @@
   "zona_fria_total": 209,
   "zona_fria_vis": 66,
   "zona_fria_pct": 31.6,
-  "sin_preventor": 666,
-  "prev_asignados": 998,
+  "sin_preventor": 637,
+  "prev_asignados": 1027,
   "has_ref": 1124,
   "has_mail": 1124,
   "has_tel": 796,
@@ -40,7 +40,7 @@
     262,
     170,
     145,
-    38
+    39
   ],
   "crono_labels": [
     "2027-01",
@@ -58,10 +58,10 @@
     {
       "organismo": "CONSEJO PROVINCIAL DE EDUCACION (CPE)",
       "total": 681,
-      "visitados": 348,
-      "pendientes": 333,
-      "pct_avance": 51.1,
-      "vencidas": 8,
+      "visitados": 349,
+      "pendientes": 332,
+      "pct_avance": 51.2,
+      "vencidas": 7,
       "urgentes_nov": 15,
       "rgrl_pct": 51.2,
       "rar_pct": 11.9
@@ -255,14 +255,14 @@
     },
     {
       "organismo": "DIRECCION PROVINCIAL DE AERONÃUTICA",
-      "total": 5,
+      "total": 4,
       "visitados": 3,
-      "pendientes": 2,
-      "pct_avance": 60.0,
-      "vencidas": 1,
+      "pendientes": 1,
+      "pct_avance": 75.0,
+      "vencidas": 0,
       "urgentes_nov": 0,
-      "rgrl_pct": 60.0,
-      "rar_pct": 80.0
+      "rgrl_pct": 75.0,
+      "rar_pct": 75.0
     },
     {
       "organismo": "MINISTERIO DE ENERGIA",
@@ -340,27 +340,38 @@
       "urgentes_nov": 0,
       "rgrl_pct": 100.0,
       "rar_pct": 100.0
+    },
+    {
+      "organismo": "DIRECCION PROVINCIAL DE AERONAUTICA",
+      "total": 1,
+      "visitados": 0,
+      "pendientes": 1,
+      "pct_avance": 0.0,
+      "vencidas": 1,
+      "urgentes_nov": 0,
+      "rgrl_pct": 0.0,
+      "rar_pct": 100.0
     }
   ],
   "preventores": [
     {
       "preventor": "EMANUEL VALDERRAMA",
-      "asignados": 265,
-      "visitados": 264,
+      "asignados": 266,
+      "visitados": 265,
       "pendientes": 1,
       "pct_completado": 99.6
     },
     {
       "preventor": "LUCRECIA CONTRERAS",
-      "asignados": 170,
-      "visitados": 169,
+      "asignados": 172,
+      "visitados": 171,
       "pendientes": 1,
       "pct_completado": 99.4
     },
     {
       "preventor": "DIEGO CANALES",
-      "asignados": 82,
-      "visitados": 82,
+      "asignados": 84,
+      "visitados": 84,
       "pendientes": 0,
       "pct_completado": 100.0
     },
@@ -380,10 +391,10 @@
     },
     {
       "preventor": "JAIRO GUAJARDO",
-      "asignados": 72,
-      "visitados": 68,
-      "pendientes": 4,
-      "pct_completado": 94.4
+      "asignados": 70,
+      "visitados": 70,
+      "pendientes": 0,
+      "pct_completado": 100.0
     },
     {
       "preventor": "ARACELI FERNANDEZ",
@@ -394,17 +405,17 @@
     },
     {
       "preventor": "NESTOR SCATENA",
-      "asignados": 38,
-      "visitados": 37,
+      "asignados": 39,
+      "visitados": 38,
       "pendientes": 1,
       "pct_completado": 97.4
     },
     {
       "preventor": "OSCAR ACEVEDO",
       "asignados": 32,
-      "visitados": 30,
-      "pendientes": 2,
-      "pct_completado": 93.8
+      "visitados": 31,
+      "pendientes": 1,
+      "pct_completado": 96.9
     },
     {
       "preventor": "DAIANA RAVETTI",
@@ -415,16 +426,23 @@
     },
     {
       "preventor": "JESICA VALENZUELA",
-      "asignados": 27,
+      "asignados": 30,
       "visitados": 5,
-      "pendientes": 22,
-      "pct_completado": 18.5
+      "pendientes": 25,
+      "pct_completado": 16.7
     },
     {
       "preventor": "TAMARA CHIDIAK",
       "asignados": 25,
       "visitados": 0,
       "pendientes": 25,
+      "pct_completado": 0.0
+    },
+    {
+      "preventor": "ALVA BECERRA SOLEDAD",
+      "asignados": 21,
+      "visitados": 0,
+      "pendientes": 21,
       "pct_completado": 0.0
     },
     {
@@ -447,15 +465,22 @@
       "visitados": 0,
       "pendientes": 9,
       "pct_completado": 0.0
+    },
+    {
+      "preventor": "RAMIRO CHIARAVIGLIO",
+      "asignados": 1,
+      "visitados": 0,
+      "pendientes": 1,
+      "pct_completado": 0.0
     }
   ],
   "departamentos": [
     {
       "departamento": "CONFLUENCIA",
       "total": 845,
-      "visitados": 640,
-      "pendientes": 205,
-      "pct_avance": 75.7
+      "visitados": 641,
+      "pendientes": 204,
+      "pct_avance": 75.9
     },
     {
       "departamento": "ZAPALA",
@@ -579,48 +604,7 @@
   ],
   "alertas_saneamiento": {
     "fallidas": [],
-    "sin_prev_vis": [
-      {
-        "id": 460,
-        "nombre": "CIPPA PUESTO RDLS",
-        "fecha_visita": "23/09/2026"
-      },
-      {
-        "id": 514,
-        "nombre": "HOSPITAL VILLA PEHUENIA",
-        "fecha_visita": "23/09/2026"
-      },
-      {
-        "id": 538,
-        "nombre": "ANP CHAÑY",
-        "fecha_visita": "02/10/2026"
-      },
-      {
-        "id": 554,
-        "nombre": "REGISTRO CIVIL CAVIAHUE SECCIONAL 2702",
-        "fecha_visita": "02/10/2026"
-      },
-      {
-        "id": 583,
-        "nombre": "ESCUELA PRIMARIA Nº 47- EP",
-        "fecha_visita": "02/10/2026"
-      },
-      {
-        "id": 600,
-        "nombre": "COMISARIA 44°",
-        "fecha_visita": "30/09/2026"
-      },
-      {
-        "id": 612,
-        "nombre": "DIRECCION UNIDADES DE DETENCION",
-        "fecha_visita": "21/09/2026"
-      },
-      {
-        "id": 744,
-        "nombre": "JARDIN DE INFANTES N 068",
-        "fecha_visita": "09/10/2026"
-      }
-    ],
+    "sin_prev_vis": [],
     "depto_na": [
       {
         "id": 367,
@@ -628,103 +612,103 @@
         "depto": "#N/A"
       },
       {
-        "id": 479,
+        "id": 480,
         "nombre": "EX EMBOTELLADORA",
         "depto": "#N/A"
       },
       {
-        "id": 1636,
+        "id": 1627,
         "nombre": "CENTRO DE SALUD ENF M ROCA",
         "depto": "#N/A"
       },
       {
-        "id": 1648,
+        "id": 1639,
         "nombre": "CPC - SAN LORENZO SUR",
         "depto": "#N/A"
       },
       {
-        "id": 1654,
+        "id": 1645,
         "nombre": "SECRETARÃA DE DESARROLLO COMUNITARIO DE AREAS RURALES E INCLUCIÃ“N",
         "depto": "#N/A"
       },
       {
-        "id": 1656,
+        "id": 1647,
         "nombre": "ESCUELA PRIMARIA NRO 164- EI EP EE",
         "depto": "#N/A"
       }
     ],
     "cuit_vacio": [
       {
-        "id": 598,
+        "id": 600,
         "nombre": "COMISARIA 3°"
       },
       {
-        "id": 796,
+        "id": 799,
         "nombre": "DIRECCIÓN DE PERSONAS MAYORES"
       },
       {
-        "id": 797,
+        "id": 800,
         "nombre": "INSPECTORIA VILLA LA ANGOSTURA"
       },
       {
-        "id": 798,
+        "id": 801,
         "nombre": "COMEDOR COOP RIO GRANDE"
       },
       {
-        "id": 799,
+        "id": 802,
         "nombre": "COMEDOR HIPODROMO III EDAD"
       },
       {
-        "id": 800,
+        "id": 803,
         "nombre": "Subsecretaria de Derechos Humano"
       },
       {
-        "id": 952,
+        "id": 960,
         "nombre": "Registro Civil 7ma sección oficina 2964"
       },
       {
-        "id": 1114,
+        "id": 1034,
         "nombre": "POLICIA - DESTACAMENTO MARI MENUCO"
       },
       {
-        "id": 1115,
+        "id": 1035,
         "nombre": "POLO INTEGRAL DE LAS MUJERES Y DIVERSIDADES"
       },
       {
-        "id": 1116,
-        "nombre": "Casa integral de mujeres Ivana y Mayka Rosales Plottier"
-      },
-      {
-        "id": 1117,
+        "id": 1036,
         "nombre": "CPE-SEDE SUPERVISIÓN-SEDE AULAS SATELITES"
       },
       {
-        "id": 1118,
-        "nombre": "REGISTRO CIVIL SECCION 1597"
-      },
-      {
-        "id": 1119,
+        "id": 1037,
         "nombre": "PUESTO SANITARIO LOS GUAÑACOS"
       },
       {
-        "id": 1120,
+        "id": 1038,
         "nombre": "DCF Los Bajitos"
       },
       {
-        "id": 1121,
+        "id": 1039,
         "nombre": "Dirección de Centros de Fortalecimiento Familiar"
       },
       {
-        "id": 1122,
+        "id": 1040,
         "nombre": "Centro Termal Neuquen"
       },
       {
-        "id": 1123,
+        "id": 1041,
         "nombre": "Consultorios Externos de Especialidades Médicas (Ex Huemul)"
       },
       {
-        "id": 1124,
+        "id": 1042,
         "nombre": "ESTACIÓN BIOLÓGICA"
+      },
+      {
+        "id": 1124,
+        "nombre": "Casa integral de mujeres Ivana y Mayka Rosales Plottier"
+      },
+      {
+        "id": 1126,
+        "nombre": "REGISTRO CIVIL SECCION 1597"
       }
     ],
     "sin_fecha_cronograma": [
@@ -752,6 +736,6 @@
         ]
       }
     ],
-    "total_alertas": 33
+    "total_alertas": 25
   }
 }
