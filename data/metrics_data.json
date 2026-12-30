@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-29 14:31:33",
+  "timestamp": "2026-12-30 13:39:21",
   "total_padron": 1848,
   "total_activos": 1664,
   "total_bajas": 184,
-  "visitados": 927,
+  "visitados": 928,
   "visitas_fallidas": 0,
-  "pendientes": 737,
-  "pct_avance": 55.7,
-  "vencidas_criticas": 35,
+  "pendientes": 736,
+  "pct_avance": 55.8,
+  "vencidas_criticas": 34,
   "urgentes_nov26": 15,
   "futuras_programadas": 687,
   "rgrl_si": 929,
@@ -40,7 +40,7 @@
     262,
     170,
     145,
-    39
+    40
   ],
   "crono_labels": [
     "2027-01",
@@ -58,10 +58,10 @@
     {
       "organismo": "CONSEJO PROVINCIAL DE EDUCACION (CPE)",
       "total": 681,
-      "visitados": 349,
-      "pendientes": 332,
-      "pct_avance": 51.2,
-      "vencidas": 7,
+      "visitados": 350,
+      "pendientes": 331,
+      "pct_avance": 51.4,
+      "vencidas": 6,
       "urgentes_nov": 15,
       "rgrl_pct": 51.2,
       "rar_pct": 11.9
@@ -418,13 +418,6 @@
       "pct_completado": 96.9
     },
     {
-      "preventor": "DAIANA RAVETTI",
-      "asignados": 30,
-      "visitados": 29,
-      "pendientes": 1,
-      "pct_completado": 96.7
-    },
-    {
       "preventor": "JESICA VALENZUELA",
       "asignados": 30,
       "visitados": 5,
@@ -432,11 +425,18 @@
       "pct_completado": 16.7
     },
     {
+      "preventor": "DAIANA RAVETTI",
+      "asignados": 29,
+      "visitados": 29,
+      "pendientes": 0,
+      "pct_completado": 100.0
+    },
+    {
       "preventor": "TAMARA CHIDIAK",
-      "asignados": 25,
-      "visitados": 0,
+      "asignados": 26,
+      "visitados": 1,
       "pendientes": 25,
-      "pct_completado": 0.0
+      "pct_completado": 3.8
     },
     {
       "preventor": "ALVA BECERRA SOLEDAD",
@@ -478,9 +478,9 @@
     {
       "departamento": "CONFLUENCIA",
       "total": 845,
-      "visitados": 641,
-      "pendientes": 204,
-      "pct_avance": 75.9
+      "visitados": 642,
+      "pendientes": 203,
+      "pct_avance": 76.0
     },
     {
       "departamento": "ZAPALA",
@@ -612,103 +612,103 @@
         "depto": "#N/A"
       },
       {
-        "id": 480,
+        "id": 479,
         "nombre": "EX EMBOTELLADORA",
         "depto": "#N/A"
       },
       {
-        "id": 1627,
+        "id": 1636,
         "nombre": "CENTRO DE SALUD ENF M ROCA",
         "depto": "#N/A"
       },
       {
-        "id": 1639,
+        "id": 1648,
         "nombre": "CPC - SAN LORENZO SUR",
         "depto": "#N/A"
       },
       {
-        "id": 1645,
+        "id": 1654,
         "nombre": "SECRETARÃA DE DESARROLLO COMUNITARIO DE AREAS RURALES E INCLUCIÃ“N",
         "depto": "#N/A"
       },
       {
-        "id": 1647,
+        "id": 1656,
         "nombre": "ESCUELA PRIMARIA NRO 164- EI EP EE",
         "depto": "#N/A"
       }
     ],
     "cuit_vacio": [
       {
-        "id": 600,
+        "id": 598,
         "nombre": "COMISARIA 3°"
       },
       {
-        "id": 799,
+        "id": 796,
         "nombre": "DIRECCIÓN DE PERSONAS MAYORES"
       },
       {
-        "id": 800,
+        "id": 797,
         "nombre": "INSPECTORIA VILLA LA ANGOSTURA"
       },
       {
-        "id": 801,
+        "id": 798,
         "nombre": "COMEDOR COOP RIO GRANDE"
       },
       {
-        "id": 802,
+        "id": 799,
         "nombre": "COMEDOR HIPODROMO III EDAD"
       },
       {
-        "id": 803,
+        "id": 800,
         "nombre": "Subsecretaria de Derechos Humano"
       },
       {
-        "id": 960,
+        "id": 952,
         "nombre": "Registro Civil 7ma sección oficina 2964"
       },
       {
-        "id": 1034,
+        "id": 1114,
         "nombre": "POLICIA - DESTACAMENTO MARI MENUCO"
       },
       {
-        "id": 1035,
+        "id": 1115,
         "nombre": "POLO INTEGRAL DE LAS MUJERES Y DIVERSIDADES"
       },
       {
-        "id": 1036,
-        "nombre": "CPE-SEDE SUPERVISIÓN-SEDE AULAS SATELITES"
-      },
-      {
-        "id": 1037,
-        "nombre": "PUESTO SANITARIO LOS GUAÑACOS"
-      },
-      {
-        "id": 1038,
-        "nombre": "DCF Los Bajitos"
-      },
-      {
-        "id": 1039,
-        "nombre": "Dirección de Centros de Fortalecimiento Familiar"
-      },
-      {
-        "id": 1040,
-        "nombre": "Centro Termal Neuquen"
-      },
-      {
-        "id": 1041,
-        "nombre": "Consultorios Externos de Especialidades Médicas (Ex Huemul)"
-      },
-      {
-        "id": 1042,
-        "nombre": "ESTACIÓN BIOLÓGICA"
-      },
-      {
-        "id": 1124,
+        "id": 1116,
         "nombre": "Casa integral de mujeres Ivana y Mayka Rosales Plottier"
       },
       {
-        "id": 1126,
+        "id": 1117,
+        "nombre": "CPE-SEDE SUPERVISIÓN-SEDE AULAS SATELITES"
+      },
+      {
+        "id": 1118,
         "nombre": "REGISTRO CIVIL SECCION 1597"
+      },
+      {
+        "id": 1119,
+        "nombre": "PUESTO SANITARIO LOS GUAÑACOS"
+      },
+      {
+        "id": 1120,
+        "nombre": "DCF Los Bajitos"
+      },
+      {
+        "id": 1121,
+        "nombre": "Dirección de Centros de Fortalecimiento Familiar"
+      },
+      {
+        "id": 1122,
+        "nombre": "Centro Termal Neuquen"
+      },
+      {
+        "id": 1123,
+        "nombre": "Consultorios Externos de Especialidades Médicas (Ex Huemul)"
+      },
+      {
+        "id": 1124,
+        "nombre": "ESTACIÓN BIOLÓGICA"
       }
     ],
     "sin_fecha_cronograma": [
