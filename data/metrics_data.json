@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31 13:52:45",
+  "timestamp": "2027-01-01 14:29:03",
   "total_padron": 1848,
   "total_activos": 1664,
   "total_bajas": 184,
@@ -8,8 +8,8 @@
   "pendientes": 736,
   "pct_avance": 55.8,
   "vencidas_criticas": 49,
-  "urgentes_nov26": 0,
-  "futuras_programadas": 687,
+  "urgentes_nov26": 149,
+  "futuras_programadas": 538,
   "rgrl_si": 929,
   "rgrl_pct": 55.8,
   "rgrl_vencidos_pend": 187,
@@ -43,13 +43,11 @@
     40
   ],
   "crono_labels": [
-    "2027-01",
     "2027-02",
     "2027-03",
     "2027-04"
   ],
   "crono_values": [
-    149,
     157,
     153,
     228
@@ -62,7 +60,7 @@
       "pendientes": 331,
       "pct_avance": 51.4,
       "vencidas": 21,
-      "urgentes_nov": 0,
+      "urgentes_nov": 35,
       "rgrl_pct": 51.2,
       "rar_pct": 11.9
     },
@@ -73,7 +71,7 @@
       "pendientes": 50,
       "pct_avance": 78.9,
       "vencidas": 5,
-      "urgentes_nov": 0,
+      "urgentes_nov": 4,
       "rgrl_pct": 78.9,
       "rar_pct": 68.8
     },
@@ -84,7 +82,7 @@
       "pendientes": 75,
       "pct_avance": 56.1,
       "vencidas": 4,
-      "urgentes_nov": 0,
+      "urgentes_nov": 16,
       "rgrl_pct": 56.1,
       "rar_pct": 3.5
     },
@@ -95,7 +93,7 @@
       "pendientes": 67,
       "pct_avance": 44.6,
       "vencidas": 3,
-      "urgentes_nov": 0,
+      "urgentes_nov": 28,
       "rgrl_pct": 46.3,
       "rar_pct": 43.8
     },
@@ -106,7 +104,7 @@
       "pendientes": 36,
       "pct_avance": 66.7,
       "vencidas": 1,
-      "urgentes_nov": 0,
+      "urgentes_nov": 5,
       "rgrl_pct": 66.7,
       "rar_pct": 67.6
     },
@@ -117,7 +115,7 @@
       "pendientes": 15,
       "pct_avance": 81.5,
       "vencidas": 0,
-      "urgentes_nov": 0,
+      "urgentes_nov": 6,
       "rgrl_pct": 80.2,
       "rar_pct": 77.8
     },
@@ -128,7 +126,7 @@
       "pendientes": 31,
       "pct_avance": 38.0,
       "vencidas": 3,
-      "urgentes_nov": 0,
+      "urgentes_nov": 11,
       "rgrl_pct": 38.0,
       "rar_pct": 44.0
     },
@@ -150,7 +148,7 @@
       "pendientes": 28,
       "pct_avance": 3.4,
       "vencidas": 0,
-      "urgentes_nov": 0,
+      "urgentes_nov": 11,
       "rgrl_pct": 3.4,
       "rar_pct": 3.4
     },
@@ -161,7 +159,7 @@
       "pendientes": 27,
       "pct_avance": 0.0,
       "vencidas": 10,
-      "urgentes_nov": 0,
+      "urgentes_nov": 2,
       "rgrl_pct": 3.7,
       "rar_pct": 37.0
     },
@@ -172,7 +170,7 @@
       "pendientes": 20,
       "pct_avance": 23.1,
       "vencidas": 0,
-      "urgentes_nov": 0,
+      "urgentes_nov": 12,
       "rgrl_pct": 23.1,
       "rar_pct": 23.1
     },
@@ -183,7 +181,7 @@
       "pendientes": 23,
       "pct_avance": 0.0,
       "vencidas": 0,
-      "urgentes_nov": 0,
+      "urgentes_nov": 16,
       "rgrl_pct": 0.0,
       "rar_pct": 0.0
     },
@@ -194,7 +192,7 @@
       "pendientes": 9,
       "pct_avance": 55.0,
       "vencidas": 1,
-      "urgentes_nov": 0,
+      "urgentes_nov": 2,
       "rgrl_pct": 55.0,
       "rar_pct": 60.0
     },
@@ -293,7 +291,7 @@
       "pendientes": 3,
       "pct_avance": 0.0,
       "vencidas": 0,
-      "urgentes_nov": 0,
+      "urgentes_nov": 1,
       "rgrl_pct": 0.0,
       "rar_pct": 0.0
     },
